@@ -1,0 +1,105 @@
+177,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+177,"t","Table 40.  Chemigation and Water Sources for Irrigated Items in the Open:  2023 and 2018 (continued)"
+177,"t","[Excludes area under protection and institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+177,"h","","","","","","","","","","","","","",""
+177,"h","","","Peanuts","Peanuts","Peanuts","Peanuts","Peanuts","Peanuts","Peanuts","Peanuts","Peanuts","Peanuts","Peanuts","Peanuts"
+177,"h","","","","","","","","","","","","","",""
+177,"h","","","","","Chemigation","Chemigation","Chemigation","Chemigation","Water source","Water source","Water source","Water source","Water source","Water source"
+177,"h","","","","","","","","","","","","","",""
+177,"h","","","","","","","","","Ground water","Ground water","On-farm","On-farm","Water from","Water from"
+177,"h","","","","Irrigated","Commercial fertilizer","Commercial fertilizer","Pesticide application","Pesticide application","from wells","from wells","surface water","surface water","off-farm suppliers","off-farm suppliers"
+177,"h","","","","acres","","","","","","","","","",""
+177,"h","Geographic area","","Farms1/","harvested1/","Farms","Acres","Farms","Acres","Farms","Acres","Farms","Acres","Farms","Acres"
+177,"h","","","","","","","","","","","","","",""
+177,"d","United States","2023",1875,540245,100,27997,85,22269,1565,480644,509,62191,29,"(D)"
+177,"d","","2018",1701,460155,126,27220,108,29124,1427,417239,428,60826,6,600
+177,"d","","",,,,,,,,,,,,
+177,"d","2023 DATA","",,,,,,,,,,,,
+177,"d","","",,,,,,,,,,,,
+177,"d","Alabama","",81,16762,1,"(D)",-,-,43,"(D)",45,4105,-,-
+177,"d","Alaska","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Arizona","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Arkansas","",57,22435,-,-,-,-,57,22435,-,-,-,-
+177,"d","California","",14,14,-,-,-,-,14,14,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Colorado","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Connecticut","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Delaware","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Florida","",144,56469,-,-,3,4080,144,56469,-,-,-,-
+177,"d","Georgia","",1131,293879,23,5750,51,8805,946,242984,401,53464,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Hawaii","",29,"(D)",15,17,-,-,-,-,-,-,29,"(D)"
+177,"d","Idaho","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Illinois","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Indiana","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Iowa","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Kansas","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Kentucky","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Louisiana","",2,"(D)",-,-,-,-,2,"(D)",-,-,-,-
+177,"d","Maine","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Maryland","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Massachusetts","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Michigan","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Minnesota","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Mississippi","",9,1800,-,-,-,-,9,1800,-,-,-,-
+177,"d","Missouri","",34,11840,-,-,-,-,34,11840,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Montana","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Nebraska","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Nevada","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","New Hampshire","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","New Jersey","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","New Mexico","",4,1000,-,-,-,-,4,1000,-,-,-,-
+177,"d","New York","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","North Carolina","",42,7258,-,-,-,-,9,2925,35,4333,-,-
+177,"d","North Dakota","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Ohio","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Oklahoma","",9,5356,3,"(D)",-,-,9,5356,-,-,-,-
+177,"d","Oregon","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Pennsylvania","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Rhode Island","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","South Carolina","",143,18311,27,2712,27,2712,118,18025,28,289,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","South Dakota","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Tennessee","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Texas","",176,104490,31,15974,4,6672,176,104490,-,-,-,-
+177,"d","Utah","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Vermont","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Virginia","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Washington","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","West Virginia","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Wisconsin","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Wyoming","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Water Resource Regions","",,,,,,,,,,,,
+177,"d","","",,,,,,,,,,,,
+177,"d","Region 01 New England","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 02 Mid-Atlantic","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 03 South Atlantic-Gulf","",1550,394479,51,9366,81,15597,1269,"(D)",509,62191,-,-
+177,"d","Region 04 Great Lakes","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 05 Ohio","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Region 06 Tennessee","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 07 Upper Mississippi","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 08 Lower Mississippi","",93,"(D)",-,-,-,-,93,"(D)",-,-,-,-
+177,"d","Region 09 Souris-Red-Rainy","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 10 Missouri","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Region 11 Arkansas-White-Red","",33,38066,3,2640,-,-,33,38066,-,-,-,-
+177,"d","Region 12 Texas-Gulf","",156,72780,31,15974,4,6672,156,72780,-,-,-,-
+177,"d","Region 13 Rio Grande","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 14 Upper Colorado","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 15 Lower Colorado","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","","",,,,,,,,,,,,
+177,"d","Region 16 Great Basin","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 17 Pacific Northwest","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 18 California","",14,14,-,-,-,-,14,14,-,-,-,-
+177,"d","Region 19 Alaska","",-,-,-,-,-,-,-,-,-,-,-,-
+177,"d","Region 20 Hawaii","",29,"(D)",15,17,-,-,-,-,-,-,29,"(D)"
+177,"c",""
+177,"c","See footnote(s) at end of table.","--continued"

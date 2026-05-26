@@ -1,0 +1,105 @@
+213,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+213,"t","Table 46.  Irrigation for Nursery, Greenhouse, and Other Horticultural Crops Grown Under Protection:  2023 and 2018 (continued)"
+213,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+213,"h","","","","","","","","","","",""
+213,"h","","","Gravity irrigation","Gravity irrigation","Gravity irrigation","Gravity irrigation","Gravity irrigation","Gravity irrigation","Gravity irrigation","Gravity irrigation","Gravity irrigation"
+213,"h","","","","","","","","","","",""
+213,"h","","","","","","Water source","Water source","Water source","Water source","Water source","Water source"
+213,"h","","","","","","","","","","",""
+213,"h","","","","","","Ground water from wells","Ground water from wells","On-farm surface water","On-farm surface water","Off-farm water (all suppliers)","Off-farm water (all suppliers)"
+213,"h","","","","","Gallons","","","","","",""
+213,"h","","","","Square feet","applied","","Gallons applied","","Gallons applied","","Gallons applied"
+213,"h","Geographic area","","Operations","irrigated","(1,000)","Operations","(1,000)","Operations","(1,000)","Operations","(1,000)"
+213,"h","","","","","","","","","","",""
+213,"d","United States","2023",529,3431526,30965,177,12183,227,2211,151,16571
+213,"d","","2018",657,7041997,43954,288,21421,240,9423,145,13110
+213,"d","","",,,,,,,,,
+213,"d","2023 DATA","",,,,,,,,,
+213,"d","","",,,,,,,,,
+213,"d","Alabama","",-,-,-,-,-,-,-,-,-
+213,"d","Alaska","",1,"(D)","(D)",-,-,1,"(D)",-,-
+213,"d","Arizona","",5,"(D)","(D)",-,-,-,-,5,"(D)"
+213,"d","Arkansas","",5,3384,38,2,"(D)",3,"(D)",-,-
+213,"d","California","",28,168000,"(D)",-,-,-,-,28,"(D)"
+213,"d","","",,,,,,,,,
+213,"d","Colorado","",45,1104400,12430,13,2223,5,36,32,10171
+213,"d","Connecticut","",1,"(D)","(D)",1,"(D)",-,-,-,-
+213,"d","Delaware","",1,"(D)","(D)",-,-,-,-,1,"(D)"
+213,"d","Florida","",-,-,-,-,-,-,-,-,-
+213,"d","Georgia","",-,-,-,-,-,-,-,-,-
+213,"d","","",,,,,,,,,
+213,"d","Hawaii","",22,239580,578,-,-,-,-,22,578
+213,"d","Idaho","",1,"(D)","(D)",1,"(D)",-,-,-,-
+213,"d","Illinois","",10,170000,1826,10,1826,-,-,-,-
+213,"d","Indiana","",-,-,-,-,-,-,-,-,-
+213,"d","Iowa","",-,-,-,-,-,-,-,-,-
+213,"d","","",,,,,,,,,
+213,"d","Kansas","",-,-,-,-,-,-,-,-,-
+213,"d","Kentucky","",19,33173,141,12,120,7,21,-,-
+213,"d","Louisiana","",-,-,-,-,-,-,-,-,-
+213,"d","Maine","",5,"(D)","(D)",-,-,-,-,5,"(D)"
+213,"d","Maryland","",12,27120,267,6,8,-,-,6,259
+213,"d","","",,,,,,,,,
+213,"d","Massachusetts","",-,-,-,-,-,-,-,-,-
+213,"d","Michigan","",27,16200,149,-,-,27,149,-,-
+213,"d","Minnesota","",-,-,-,-,-,-,-,-,-
+213,"d","Mississippi","",11,6000,29,9,"(D)",2,"(D)",-,-
+213,"d","Missouri","",2,"(D)","(D)",2,"(D)",-,-,-,-
+213,"d","","",,,,,,,,,
+213,"d","Montana","",21,63000,340,-,-,21,340,-,-
+213,"d","Nebraska","",-,-,-,-,-,-,-,-,-
+213,"d","Nevada","",6,58200,700,-,-,6,700,-,-
+213,"d","New Hampshire","",4,10400,133,-,-,4,133,-,-
+213,"d","New Jersey","",-,-,-,-,-,-,-,-,-
+213,"d","","",,,,,,,,,
+213,"d","New Mexico","",53,127300,1730,10,1055,31,177,12,498
+213,"d","New York","",23,198168,"(D)",23,"(D)",-,-,-,-
+213,"d","North Carolina","",-,-,-,-,-,-,-,-,-
+213,"d","North Dakota","",-,-,-,-,-,-,-,-,-
+213,"d","Ohio","",25,75000,"(D)",25,"(D)",-,-,-,-
+213,"d","","",,,,,,,,,
+213,"d","Oklahoma","",-,-,-,-,-,-,-,-,-
+213,"d","Oregon","",-,-,-,-,-,-,-,-,-
+213,"d","Pennsylvania","",80,105230,652,23,368,57,77,20,207
+213,"d","Rhode Island","",-,-,-,-,-,-,-,-,-
+213,"d","South Carolina","",8,136800,499,8,499,-,-,-,-
+213,"d","","",,,,,,,,,
+213,"d","South Dakota","",-,-,-,-,-,-,-,-,-
+213,"d","Tennessee","",-,-,-,-,-,-,-,-,-
+213,"d","Texas","",8,160000,1775,-,-,-,-,8,1775
+213,"d","Utah","",6,4800,31,-,-,-,-,6,31
+213,"d","Vermont","",5,20000,279,1,"(D)",5,"(D)",-,-
+213,"d","","",,,,,,,,,
+213,"d","Virginia","",23,7662,8,8,2,15,6,-,-
+213,"d","Washington","",-,-,-,-,-,-,-,-,-
+213,"d","West Virginia","",66,59020,"(D)",23,"(D)",43,199,-,-
+213,"d","Wisconsin","",-,-,-,-,-,-,-,-,-
+213,"d","Wyoming","",6,15360,"(D)",-,-,-,-,6,"(D)"
+213,"d","","",,,,,,,,,
+213,"d","Water Resource Regions","",,,,,,,,,
+213,"d","","",,,,,,,,,
+213,"d","Region 01 New England","",10,98520,787,1,"(D)",4,"(D)",5,"(D)"
+213,"d","Region 02 Mid-Atlantic","",62,131416,1188,17,"(D)",18,"(D)",27,788
+213,"d","Region 03 South Atlantic-Gulf","",34,149550,534,17,518,17,16,-,-
+213,"d","Region 04 Great Lakes","",55,234368,2783,24,2392,32,392,-,-
+213,"d","Region 05 Ohio","",149,212599,1338,80,1080,89,258,-,-
+213,"d","","",,,,,,,,,
+213,"d","Region 06 Tennessee","",-,-,-,-,-,-,-,-,-
+213,"d","Region 07 Upper Mississippi","",10,170000,1826,10,1826,-,-,-,-
+213,"d","Region 08 Lower Mississippi","",5,3384,38,2,"(D)",3,"(D)",-,-
+213,"d","Region 09 Souris-Red-Rainy","",-,-,-,-,-,-,-,-,-
+213,"d","Region 10 Missouri","",9,14380,183,5,12,-,-,4,171
+213,"d","","",,,,,,,,,
+213,"d","Region 11 Arkansas-White-Red","",10,218000,2208,5,2205,-,-,5,2
+213,"d","Region 12 Texas-Gulf","",8,160000,1775,-,-,-,-,8,1775
+213,"d","Region 13 Rio Grande","",58,129800,1759,15,1070,31,177,17,513
+213,"d","Region 14 Upper Colorado","",27,883000,10190,-,-,5,36,22,10154
+213,"d","Region 15 Lower Colorado","",5,"(D)","(D)",-,-,-,-,5,"(D)"
+213,"d","","",,,,,,,,,
+213,"d","Region 16 Great Basin","",12,63000,731,-,-,6,700,6,31
+213,"d","Region 17 Pacific Northwest","",24,"(D)","(D)",1,"(D)",21,340,2,"(D)"
+213,"d","Region 18 California","",28,168000,"(D)",-,-,-,-,28,"(D)"
+213,"d","Region 19 Alaska","",1,"(D)","(D)",-,-,1,"(D)",-,-
+213,"d","Region 20 Hawaii","",22,239580,578,-,-,-,-,22,578
+213,"c",""
+213,"c","See footnote(s) at end of table.","--continued"

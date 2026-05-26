@@ -1,0 +1,101 @@
+55,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+55,"t","Table 16.  Energy Expenses for Pumps by Type of Energy Used:  2023 (continued)"
+55,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+55,"h","","","","","","","",""
+55,"h","","Gasoline, ethanol, and blends - con.","Gasoline, ethanol, and blends - con.","Gasoline, ethanol, and blends - con.","Gasoline, ethanol, and blends - con.","Gasoline, ethanol, and blends - con.","Gasoline, ethanol, and blends - con.","Gasoline, ethanol, and blends - con."
+55,"h","","","","","","","",""
+55,"h","","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-"
+55,"h","Geographic area","","","","","","",""
+55,"h","","$1 to","$1,000 to","$2,000 to","$5,000 to","$10,000 to","$20,000 to","$50,000 or"
+55,"h","","$999","$1,999","$4,999","$9,999","$19,999","$49,999","more"
+55,"h","","","","","","","",""
+55,"d","United States",4650,821,422,101,37,44,9
+55,"d","",,,,,,,
+55,"d","Alabama",47,-,-,-,-,-,-
+55,"d","Alaska",22,-,-,-,-,-,-
+55,"d","Arizona",21,-,-,-,3,-,1
+55,"d","Arkansas",57,-,22,22,8,13,-
+55,"d","California",159,75,-,10,3,-,-
+55,"d","",,,,,,,
+55,"d","Colorado",161,22,66,-,-,-,-
+55,"d","Connecticut",44,4,3,-,-,-,-
+55,"d","Delaware",27,6,-,-,-,-,-
+55,"d","Florida",150,60,-,-,-,-,-
+55,"d","Georgia",125,-,-,-,-,-,-
+55,"d","",,,,,,,
+55,"d","Hawaii",18,-,14,-,-,-,-
+55,"d","Idaho",76,-,23,-,-,-,-
+55,"d","Illinois",20,5,11,-,-,-,-
+55,"d","Indiana",115,10,-,-,-,-,-
+55,"d","Iowa",20,-,-,-,-,-,-
+55,"d","",,,,,,,
+55,"d","Kansas",43,4,-,-,-,-,-
+55,"d","Kentucky",168,12,-,-,-,-,-
+55,"d","Louisiana",8,-,12,11,-,10,2
+55,"d","Maine",89,5,-,-,-,-,-
+55,"d","Maryland",73,29,14,2,-,-,-
+55,"d","",,,,,,,
+55,"d","Massachusetts",98,8,-,-,-,-,-
+55,"d","Michigan",190,18,-,-,2,-,-
+55,"d","Minnesota",37,-,-,-,-,-,-
+55,"d","Mississippi",11,1,18,2,10,21,6
+55,"d","Missouri",146,35,-,-,-,-,-
+55,"d","",,,,,,,
+55,"d","Montana",91,24,43,-,-,-,-
+55,"d","Nebraska",33,58,-,-,-,-,-
+55,"d","Nevada",2,-,-,-,-,-,-
+55,"d","New Hampshire",32,2,-,-,2,-,-
+55,"d","New Jersey",32,-,25,1,-,-,-
+55,"d","",,,,,,,
+55,"d","New Mexico",103,31,32,-,-,-,-
+55,"d","New York",340,46,-,-,-,-,-
+55,"d","North Carolina",175,97,59,-,-,-,-
+55,"d","North Dakota",30,-,-,-,-,-,-
+55,"d","Ohio",284,28,-,-,-,-,-
+55,"d","",,,,,,,
+55,"d","Oklahoma",29,-,-,-,-,-,-
+55,"d","Oregon",191,40,8,20,-,-,-
+55,"d","Pennsylvania",431,70,-,-,-,-,-
+55,"d","Rhode Island",13,7,-,-,-,-,-
+55,"d","South Carolina",25,24,-,-,-,-,-
+55,"d","",,,,,,,
+55,"d","South Dakota",-,-,-,-,-,-,-
+55,"d","Tennessee",102,-,-,-,6,-,-
+55,"d","Texas",202,26,-,-,2,-,-
+55,"d","Utah",140,24,45,22,-,-,-
+55,"d","Vermont",63,5,4,-,-,-,-
+55,"d","",,,,,,,
+55,"d","Virginia",69,4,-,-,-,-,-
+55,"d","Washington",211,41,21,11,-,-,-
+55,"d","West Virginia",6,-,-,-,-,-,-
+55,"d","Wisconsin",102,-,2,-,1,-,-
+55,"d","Wyoming",19,-,-,-,-,-,-
+55,"d","",,,,,,,
+55,"d","Water Resource Regions",,,,,,,
+55,"d","",,,,,,,
+55,"d","Region 01 New England",288,30,3,-,2,-,-
+55,"d","Region 02 Mid-Atlantic",674,133,43,3,-,-,-
+55,"d","Region 03 South Atlantic-Gulf",505,161,67,-,-,-,-
+55,"d","Region 04 Great Lakes",609,31,-,-,3,-,-
+55,"d","Region 05 Ohio",616,58,9,-,-,-,-
+55,"d","",,,,,,,
+55,"d","Region 06 Tennessee",62,22,-,-,6,-,-
+55,"d","Region 07 Upper Mississippi",145,5,4,-,-,-,-
+55,"d","Region 08 Lower Mississippi",48,1,38,34,18,44,8
+55,"d","Region 09 Souris-Red-Rainy",31,-,-,-,-,-,-
+55,"d","Region 10 Missouri",274,116,43,-,-,-,-
+55,"d","",,,,,,,
+55,"d","Region 11 Arkansas-White-Red",158,2,6,1,-,-,-
+55,"d","Region 12 Texas-Gulf",133,26,-,-,2,-,-
+55,"d","Region 13 Rio Grande",91,31,32,-,-,-,-
+55,"d","Region 14 Upper Colorado",142,22,66,-,-,-,-
+55,"d","Region 15 Lower Colorado",21,-,-,-,3,-,1
+55,"d","",,,,,,,
+55,"d","Region 16 Great Basin",142,24,45,22,-,-,-
+55,"d","Region 17 Pacific Northwest",512,84,52,31,-,-,-
+55,"d","Region 18 California",159,75,-,10,3,-,-
+55,"d","Region 19 Alaska",22,-,-,-,-,-,-
+55,"d","Region 20 Hawaii",18,-,14,-,-,-,-
+55,"c",""
+55,"f","1/  Energy expenses for solar-powered pumps are not included."
+55,"f","2/  The same area may be counted multiple times when irrigated by pumps with different power sources."

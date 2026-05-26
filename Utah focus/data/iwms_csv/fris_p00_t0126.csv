@@ -1,0 +1,105 @@
+126,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+126,"t","Table 38.  Crops Harvested in the Open from Irrigated Farms and Irrigated Pastureland:  2023 and 2018"
+126,"t","[Excludes area under protection and institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+126,"h","","","","","","","","",""
+126,"h","","","","","","","","",""
+126,"h","","","Corn for grain or seed","Corn for grain or seed","Corn for grain or seed","Corn for grain or seed","Corn for grain or seed","Corn for grain or seed","Corn for grain or seed"
+126,"h","","","","","","","","",""
+126,"h","","","","","Farms by irrigated acres harvested","Farms by irrigated acres harvested","Farms by irrigated acres harvested","Farms by irrigated acres harvested","Farms by irrigated acres harvested"
+126,"h","Geographic area","","","","","","","",""
+126,"h","","","","Irrigated","","","","",""
+126,"h","","","","acres","1 to 99","100 to 249","250 to 499","500 to 999","1,000 acres"
+126,"h","","","Farms","harvested","acres","acres","acres","acres","or more"
+126,"h","","","","","","","","",""
+126,"d","United States","2023",30089,11641724,8317,8968,6212,3928,2664
+126,"d","","2018",31828,11610238,8764,9519,6583,4522,2440
+126,"d","","",,,,,,,
+126,"d","2023 DATA","",,,,,,,
+126,"d","","",,,,,,,
+126,"d","Alabama","",203,46636,83,71,33,4,12
+126,"d","Alaska","",-,-,-,-,-,-,-
+126,"d","Arizona","",29,32396,24,1,1,-,3
+126,"d","Arkansas","",1241,712483,96,249,326,379,191
+126,"d","California","",203,65055,49,75,55,11,13
+126,"d","","",,,,,,,
+126,"d","Colorado","",1192,501507,269,455,124,245,99
+126,"d","Connecticut","",-,-,-,-,-,-,-
+126,"d","Delaware","",281,67164,106,84,50,34,7
+126,"d","Florida","",113,51317,-,30,40,39,4
+126,"d","Georgia","",757,267209,197,218,196,105,41
+126,"d","","",,,,,,,
+126,"d","Hawaii","",15,1142,12,1,1,1,-
+126,"d","Idaho","",448,78099,281,85,42,22,18
+126,"d","Illinois","",1140,406618,307,375,204,150,104
+126,"d","Indiana","",1199,308165,550,285,172,146,46
+126,"d","Iowa","",510,139614,190,143,54,110,13
+126,"d","","",,,,,,,
+126,"d","Kansas","",2476,1145431,531,804,503,312,326
+126,"d","Kentucky","",107,40923,37,27,23,4,16
+126,"d","Louisiana","",511,377187,36,104,106,118,147
+126,"d","Maine","",-,-,-,-,-,-,-
+126,"d","Maryland","",279,55381,107,98,51,17,6
+126,"d","","",,,,,,,
+126,"d","Massachusetts","",-,-,-,-,-,-,-
+126,"d","Michigan","",1049,274683,484,291,160,62,52
+126,"d","Minnesota","",1191,302357,458,377,209,102,45
+126,"d","Mississippi","",554,354588,41,156,114,114,129
+126,"d","Missouri","",871,398800,204,192,267,98,110
+126,"d","","",,,,,,,
+126,"d","Montana","",88,20233,28,33,15,12,-
+126,"d","Nebraska","",10597,4440928,2389,3266,2513,1432,997
+126,"d","Nevada","",43,4215,32,1,10,-,-
+126,"d","New Hampshire","",5,325,5,-,-,-,-
+126,"d","New Jersey","",62,9241,40,8,11,1,2
+126,"d","","",,,,,,,
+126,"d","New Mexico","",35,19736,6,-,-,21,8
+126,"d","New York","",59,810,56,3,-,-,-
+126,"d","North Carolina","",258,38394,174,37,27,15,5
+126,"d","North Dakota","",320,106949,63,123,81,32,21
+126,"d","Ohio","",105,13404,69,22,11,2,1
+126,"d","","",,,,,,,
+126,"d","Oklahoma","",236,84603,4,132,71,20,9
+126,"d","Oregon","",260,48771,181,43,20,10,6
+126,"d","Pennsylvania","",57,2406,51,6,-,-,-
+126,"d","Rhode Island","",-,-,-,-,-,-,-
+126,"d","South Carolina","",273,57247,155,53,27,27,11
+126,"d","","",,,,,,,
+126,"d","South Dakota","",716,200709,134,285,215,78,4
+126,"d","Tennessee","",242,62741,36,141,29,33,3
+126,"d","Texas","",919,563705,204,214,264,80,157
+126,"d","Utah","",221,25710,109,89,23,-,-
+126,"d","Vermont","",-,-,-,-,-,-,-
+126,"d","","",,,,,,,
+126,"d","Virginia","",94,14064,43,36,11,3,1
+126,"d","Washington","",209,103283,75,50,30,32,22
+126,"d","West Virginia","",-,-,-,-,-,-,-
+126,"d","Wisconsin","",634,159574,244,212,100,47,31
+126,"d","Wyoming","",287,37921,157,93,23,10,4
+126,"d","","",,,,,,,
+126,"d","Water Resource Regions","",,,,,,,
+126,"d","","",,,,,,,
+126,"d","Region 01 New England","",5,325,5,-,-,-,-
+126,"d","Region 02 Mid-Atlantic","",765,146971,339,232,123,55,16
+126,"d","Region 03 South Atlantic-Gulf","",1565,443794,604,382,326,189,64
+126,"d","Region 04 Great Lakes","",1574,361305,797,428,193,91,65
+126,"d","Region 05 Ohio","",868,234940,367,220,154,91,36
+126,"d","","",,,,,,,
+126,"d","Region 06 Tennessee","",141,33835,31,94,6,1,9
+126,"d","Region 07 Upper Mississippi","",3289,963135,1154,1014,546,382,193
+126,"d","Region 08 Lower Mississippi","",2689,1613157,259,637,652,620,521
+126,"d","Region 09 Souris-Red-Rainy","",276,94495,77,79,70,33,17
+126,"d","Region 10 Missouri","",14145,5605354,3362,4545,3185,1869,1184
+126,"d","","",,,,,,,
+126,"d","Region 11 Arkansas-White-Red","",2758,1614090,395,829,600,475,459
+126,"d","Region 12 Texas-Gulf","",457,154818,110,107,157,46,37
+126,"d","Region 13 Rio Grande","",30,276,30,-,-,-,-
+126,"d","Region 14 Upper Colorado","",108,23142,22,44,41,-,1
+126,"d","Region 15 Lower Colorado","",32,32840,24,4,1,-,3
+126,"d","","",,,,,,,
+126,"d","Region 16 Great Basin","",241,21645,141,90,10,-,-
+126,"d","Region 17 Pacific Northwest","",931,231849,539,190,92,64,46
+126,"d","Region 18 California","",200,64611,49,72,55,11,13
+126,"d","Region 19 Alaska","",-,-,-,-,-,-,-
+126,"d","Region 20 Hawaii","",15,1142,12,1,1,1,-
+126,"c",""
+126,"c","--continued"

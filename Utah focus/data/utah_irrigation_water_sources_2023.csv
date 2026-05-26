@@ -1,0 +1,5 @@
+source,farms,acres_irrigated,acre_feet_applied,avg_foot_per_acre,open_acres_irrigated,open_acre_feet_applied,open_avg_foot_per_acre,only_source_farms,only_source_acres,avg_foot_per_acre_only_source
+All sources,10432,986166,2221874,2.3,985863,2221470,2.3,,,
+Groundwater,1261,243868,746876,,,,,1003,211936,3.1
+On-farm surface water,904,86687,113280,,,,,807,76522,1.2
+Off-farm supplier water,8563,657536,1361314,,,,,8308,629055,2.1

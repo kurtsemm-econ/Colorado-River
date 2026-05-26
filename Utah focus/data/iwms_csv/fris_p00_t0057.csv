@@ -1,0 +1,102 @@
+57,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+57,"t","Table 18.  Expenses for Irrigation Water from Off-Farm Suppliers:  2023"
+57,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+57,"h","","","","","","","","","","","",""
+57,"h","","","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water","Farms reporting cost for off-farm water"
+57,"h","","","","","","","","","","","",""
+57,"h","","Farms","Farms","","","","Average cost","","","","",""
+57,"h","","irrigating","reporting","","Average cost","","per","","","","",""
+57,"h","","with","cost for","Total","per acre","Average cost","10,000 sq ft","Farms by average cost per acre-foot in the open1/","Farms by average cost per acre-foot in the open1/","Farms by average cost per acre-foot in the open1/","Farms by average cost per acre-foot in the open1/","Farms by average cost per acre-foot in the open1/"
+57,"h","","off-farm","off-farm","cost","in the open1/","per acre-foot1/","under protection2/","","","","",""
+57,"h","Geographic area","water","water","($1,000)","(dollars)","(dollars)","(dollars)","$1 to $9","$10 to $19","$20 to $29","$30 to $59","$60 or more"
+57,"h","","","","","","","","","","","",""
+57,"d","United States",86375,60161,1138030,123.80,54.22,1047,5372,6663,5465,10450,26390
+57,"d","",,,,,,,,,,,
+57,"d","Alabama",202,162,104,71.15,55.52,"(D)",-,23,-,-,87
+57,"d","Alaska",89,85,23,366.67,550.00,366,-,-,-,-,4
+57,"d","Arizona",1647,1079,58697,155.38,37.57,967,84,92,182,344,327
+57,"d","Arkansas",198,150,549,47.03,27.24,2698,-,2,-,9,86
+57,"d","California",18754,16675,767961,204.20,71.98,1294,1059,1282,1013,2447,9934
+57,"d","",,,,,,,,,,,
+57,"d","Colorado",9251,5224,23177,39.36,24.12,1279,570,841,706,1247,1611
+57,"d","Connecticut",89,80,660,501.08,1204.09,"(D)",-,-,-,-,34
+57,"d","Delaware",8,6,24,-,-,4388,-,-,-,-,-
+57,"d","Florida",279,107,226,47.60,42.15,4638,-,-,-,11,30
+57,"d","Georgia",227,173,180,299.77,229.64,"(D)",-,-,-,9,109
+57,"d","",,,,,,,,,,,
+57,"d","Hawaii",1613,1556,9478,316.02,216.27,869,3,15,-,18,1079
+57,"d","Idaho",8278,5456,37942,41.14,23.35,4336,962,768,736,1101,1831
+57,"d","Illinois",193,127,1009,383.62,383.62,1607,-,-,-,-,48
+57,"d","Indiana",280,155,202,123.82,324.74,766,-,10,-,-,45
+57,"d","Iowa",179,137,335,1229.00,1229.00,259,-,-,-,-,30
+57,"d","",,,,,,,,,,,
+57,"d","Kansas",412,338,909,26.98,35.65,1261,20,20,-,41,110
+57,"d","Kentucky",619,566,718,222.47,177.22,1139,11,-,18,28,171
+57,"d","Louisiana",249,158,293,793.49,882.55,1540,-,-,-,-,69
+57,"d","Maine",58,19,118,403.33,605.00,"(D)",-,-,-,6,6
+57,"d","Maryland",82,48,44,329.09,905.00,419,-,-,-,-,8
+57,"d","",,,,,,,,,,,
+57,"d","Massachusetts",254,165,489,300.23,353.21,2712,-,-,-,-,93
+57,"d","Michigan",497,280,4341,538.01,2301.05,863,-,-,-,-,50
+57,"d","Minnesota",111,98,12210,1482.52,936.69,579,-,-,-,-,43
+57,"d","Mississippi",194,157,140,123.37,173.45,2389,-,-,2,17,85
+57,"d","Missouri",353,202,439,403.24,381.68,1220,-,-,-,11,73
+57,"d","",,,,,,,,,,,
+57,"d","Montana",5208,2417,11667,22.27,17.90,709,418,502,169,582,717
+57,"d","Nebraska",1694,1520,26622,69.58,72.03,1712,4,117,224,500,624
+57,"d","Nevada",870,531,5947,26.43,8.57,878,126,228,95,-,63
+57,"d","New Hampshire",48,33,42,87.50,583.33,2033,-,-,-,-,3
+57,"d","New Jersey",153,153,1468,132.67,132.67,2970,-,-,-,-,65
+57,"d","",,,,,,,,,,,
+57,"d","New Mexico",5173,2885,5758,44.18,24.91,968,405,480,311,509,1099
+57,"d","New York",650,527,2399,308.52,581.13,4821,-,18,-,18,195
+57,"d","North Carolina",218,193,704,404.04,277.98,"(D)",-,-,-,-,153
+57,"d","North Dakota",200,129,1485,44.66,58.74,796,4,20,10,23,44
+57,"d","Ohio",465,374,1934,45.51,232.46,443,14,15,-,-,121
+57,"d","",,,,,,,,,,,
+57,"d","Oklahoma",233,180,260,144.17,440.79,470,-,-,-,-,115
+57,"d","Oregon",6222,4170,23585,66.07,37.67,1338,266,444,276,771,2228
+57,"d","Pennsylvania",227,141,570,146.03,170.30,1923,-,-,-,6,41
+57,"d","Rhode Island",54,32,152,1655.84,1902.99,1799,-,-,-,-,12
+57,"d","South Carolina",239,167,410,457.38,2315.31,2659,-,-,-,-,97
+57,"d","",,,,,,,,,,,
+57,"d","South Dakota",429,353,3359,56.34,65.28,581,45,29,81,79,80
+57,"d","Tennessee",298,169,325,278.57,198.31,1232,-,-,-,-,42
+57,"d","Texas",2010,1739,33819,116.61,91.47,1628,80,264,182,275,726
+57,"d","Utah",8594,5271,21257,52.54,24.24,921,723,890,872,1182,1488
+57,"d","Vermont",55,38,73,-,-,1344,-,-,-,-,-
+57,"d","",,,,,,,,,,,
+57,"d","Virginia",162,97,423,1256.00,1256.00,4105,-,-,-,-,32
+57,"d","Washington",5416,3770,65354,113.01,49.89,747,94,135,215,905,2199
+57,"d","West Virginia",87,81,98,157.09,157.09,334,-,-,-,6,19
+57,"d","Wisconsin",162,116,551,37.78,57.69,1721,-,-,-,21,21
+57,"d","Wyoming",3392,1872,9499,30.30,18.32,1490,484,468,373,284,243
+57,"d","",,,,,,,,,,,
+57,"d","Water Resource Regions",,,,,,,,,,,
+57,"d","",,,,,,,,,,,
+57,"d","Region 01 New England",507,329,1461,639.42,1008.81,1378,-,-,-,6,148
+57,"d","Region 02 Mid-Atlantic",717,521,2969,233.10,413.81,3958,-,-,-,-,140
+57,"d","Region 03 South Atlantic-Gulf",1144,786,1922,177.69,158.66,1422,-,23,2,28,423
+57,"d","Region 04 Great Lakes",1332,932,8020,236.45,700.71,688,-,18,-,18,287
+57,"d","Region 05 Ohio",1350,1104,1526,152.22,176.15,1274,25,25,18,40,354
+57,"d","",,,,,,,,,,,
+57,"d","Region 06 Tennessee",375,246,257,228.10,330.34,1233,-,-,-,9,136
+57,"d","Region 07 Upper Mississippi",573,389,1721,51.53,76.82,1271,-,-,-,32,94
+57,"d","Region 08 Lower Mississippi",365,226,574,50.70,27.59,1175,-,2,-,-,88
+57,"d","Region 09 Souris-Red-Rainy",60,32,12016,1427.02,908.69,1024,-,5,-,-,19
+57,"d","Region 10 Missouri",11372,7090,61311,41.98,32.82,727,883,1393,959,1559,1835
+57,"d","",,,,,,,,,,,
+57,"d","Region 11 Arkansas-White-Red",2254,1367,4747,38.04,19.28,879,124,118,110,146,633
+57,"d","Region 12 Texas-Gulf",1492,1282,29297,124.78,99.75,2258,8,171,110,256,580
+57,"d","Region 13 Rio Grande",3895,2625,9995,52.32,30.79,646,375,385,292,468,1007
+57,"d","Region 14 Upper Colorado",9116,4721,12433,29.73,15.81,978,719,738,731,1072,1323
+57,"d","Region 15 Lower Colorado",1915,1256,67587,154.31,36.11,965,106,94,185,375,425
+57,"d","",,,,,,,,,,,
+57,"d","Region 16 Great Basin",8117,4924,23207,47.00,19.30,923,737,965,770,976,1381
+57,"d","Region 17 Pacific Northwest",21064,13777,127342,67.24,35.77,1103,1328,1354,1263,2959,6395
+57,"d","Region 18 California",19025,16913,762141,203.06,72.85,1294,1064,1357,1025,2488,10039
+57,"d","Region 19 Alaska",89,85,23,366.67,550.00,366,-,-,-,-,4
+57,"d","Region 20 Hawaii",1613,1556,9478,316.02,216.27,869,3,15,-,18,1079
+57,"c",""
+57,"f","1/  Average cost per acre and average cost per acre-foot do not include farms with off-farm water costs for irrigating square feet under protection."
+57,"f","2/  Average cost per 10,000 square feet does not include farms with off-farm water costs for irrigating acreage in the open."

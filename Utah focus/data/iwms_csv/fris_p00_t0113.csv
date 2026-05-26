@@ -1,0 +1,106 @@
+113,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+113,"t","Table 32.  Gravity Irrigation in Fields in the Open:  2023 and 2018 (continued)"
+113,"t","[Excludes area under protection and institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+113,"h","","","","","","","","","","","",""
+113,"h","","","","","","","","","","","Other gravity systems,","Other gravity systems,"
+113,"h","","","Controlled Flooding (within borders, levees, or basins) - con.","Controlled Flooding (within borders, levees, or basins) - con.","Controlled Flooding (within borders, levees, or basins) - con.","Controlled Flooding (within borders, levees, or basins) - con.","Controlled Flooding (within borders, levees, or basins) - con.","Controlled Flooding (within borders, levees, or basins) - con.","Uncontrolled flooding","Uncontrolled flooding","including water seepage","including water seepage"
+113,"h","","","","","","","","","","","",""
+113,"h","Geographic area","","Poly pipe","Poly pipe","Above ground","Above ground","","","","","",""
+113,"h","","","(or other single-year","(or other single-year","pipe (except","pipe (except","","","","","",""
+113,"h","","","use, lay-flat tubing","use, lay-flat tubing","poly pipe)","poly pipe)","Underground pipe","Underground pipe","","","",""
+113,"h","","","","","","","","","","","",""
+113,"h","","","","Acres","","Acres","","Acres","","Acres","","Acres"
+113,"h","","","Farms","irrigated","Farms","irrigated","Farms","irrigated","Farms","irrigated","Farms","irrigated"
+113,"h","","","","","","","","","","","",""
+113,"d","United States","2023",2339,734550,2348,198389,4365,925859,9997,1461036,2185,326693
+113,"d","","2018",3234,724723,2314,230089,5795,1419056,15298,1881732,3752,169743
+113,"d","","",,,,,,,,,,
+113,"d","2023 DATA","",,,,,,,,,,
+113,"d","","",,,,,,,,,,
+113,"d","Alabama","",-,-,-,-,-,-,-,-,-,-
+113,"d","Alaska","",-,-,-,-,-,-,-,-,2,"(D)"
+113,"d","Arizona","",3,15,57,295,79,5437,268,16974,19,38
+113,"d","Arkansas","",579,475541,51,29177,361,206520,40,18694,7,7
+113,"d","California","",89,17575,191,80174,2225,419353,1214,99179,324,12336
+113,"d","","",,,,,,,,,,
+113,"d","Colorado","",551,31727,591,15652,135,1895,1938,241026,254,28363
+113,"d","Connecticut","",-,-,-,-,-,-,-,-,4,8
+113,"d","Delaware","",-,-,-,-,-,-,-,-,5,1250
+113,"d","Florida","",-,-,-,-,30,1560,60,780,47,195689
+113,"d","Georgia","",-,-,-,-,-,-,-,-,36,765
+113,"d","","",,,,,,,,,,
+113,"d","Hawaii","",14,560,14,"(D)",14,"(D)",17,461,32,502
+113,"d","Idaho","",101,4769,179,2886,84,2781,1021,79229,194,18855
+113,"d","Illinois","",-,-,-,-,-,-,-,-,12,30
+113,"d","Indiana","",-,-,-,-,-,-,-,-,1,"(D)"
+113,"d","Iowa","",-,-,-,-,-,-,-,-,22,22
+113,"d","","",,,,,,,,,,
+113,"d","Kansas","",-,-,-,-,22,4400,-,-,-,-
+113,"d","Kentucky","",7,28,-,-,-,-,-,-,6,6
+113,"d","Louisiana","",146,90878,-,-,278,183923,46,4904,-,-
+113,"d","Maine","",-,-,-,-,-,-,-,-,5,5
+113,"d","Maryland","",-,-,-,-,-,-,-,-,-,-
+113,"d","","",,,,,,,,,,
+113,"d","Massachusetts","",9,288,1,"(D)",26,"(D)",11,82,38,244
+113,"d","Michigan","",-,-,-,-,-,-,-,-,27,27
+113,"d","Minnesota","",-,-,-,-,16,80,-,-,-,-
+113,"d","Mississippi","",65,34280,9,1350,5,6880,8,320,8,8
+113,"d","Missouri","",39,28366,11,22,18,14189,12,120,35,334
+113,"d","","",,,,,,,,,,
+113,"d","Montana","",59,7566,284,21055,38,5678,981,217958,50,1292
+113,"d","Nebraska","",-,-,29,145,-,-,116,8096,30,19500
+113,"d","Nevada","",34,6060,9,13905,123,13720,272,136575,8,"(D)"
+113,"d","New Hampshire","",-,-,3,"(D)",-,-,-,-,8,153
+113,"d","New Jersey","",-,-,-,-,-,-,-,-,-,-
+113,"d","","",,,,,,,,,,
+113,"d","New Mexico","",221,1905,193,3754,298,25219,377,19467,130,626
+113,"d","New York","",-,-,-,-,-,-,-,-,38,58
+113,"d","North Carolina","",-,-,-,-,-,-,-,-,-,-
+113,"d","North Dakota","",-,-,15,300,-,-,-,-,-,-
+113,"d","Ohio","",-,-,-,-,-,-,-,-,4,540
+113,"d","","",,,,,,,,,,
+113,"d","Oklahoma","",-,-,-,-,-,-,29,1885,-,-
+113,"d","Oregon","",61,776,80,3904,3,7500,1099,96367,232,15242
+113,"d","Pennsylvania","",-,-,-,-,-,-,-,-,8,250
+113,"d","Rhode Island","",-,-,-,-,-,-,-,-,5,"(D)"
+113,"d","South Carolina","",-,-,-,-,8,48,24,24,24,24
+113,"d","","",,,,,,,,,,
+113,"d","South Dakota","",-,-,79,2022,52,1118,31,598,-,-
+113,"d","Tennessee","",-,-,-,-,-,-,-,-,-,-
+113,"d","Texas","",153,20032,75,593,277,10773,282,227237,136,998
+113,"d","Utah","",45,2490,65,473,159,10553,1205,84823,217,9936
+113,"d","Vermont","",-,-,4,"(D)",-,-,-,-,5,"(D)"
+113,"d","","",,,,,,,,,,
+113,"d","Virginia","",-,-,-,-,9,9,-,-,-,-
+113,"d","Washington","",7,490,82,845,21,252,115,3734,72,1838
+113,"d","West Virginia","",-,-,-,-,-,-,-,-,10,"(D)"
+113,"d","Wisconsin","",-,-,42,693,42,1176,-,-,23,59
+113,"d","Wyoming","",156,11204,284,20662,42,2266,831,202503,107,15832
+113,"d","","",,,,,,,,,,
+113,"d","Water Resource Regions","",,,,,,,,,,
+113,"d","","",,,,,,,,,,
+113,"d","Region 01 New England","",9,288,4,"(D)",26,"(D)",11,82,60,418
+113,"d","Region 02 Mid-Atlantic","",-,-,-,-,9,9,-,-,57,1690
+113,"d","Region 03 South Atlantic-Gulf","",-,-,-,-,38,1608,84,804,107,196478
+113,"d","Region 04 Great Lakes","",-,-,4,24,-,-,-,-,58,706
+113,"d","Region 05 Ohio","",7,28,-,-,-,-,-,-,11,"(D)"
+113,"d","","",,,,,,,,,,
+113,"d","Region 06 Tennessee","",-,-,-,-,-,-,-,-,-,-
+113,"d","Region 07 Upper Mississippi","",-,-,53,715,58,1256,-,-,35,67
+113,"d","Region 08 Lower Mississippi","",697,538392,53,29967,622,392293,79,16394,8,8
+113,"d","Region 09 Souris-Red-Rainy","",-,-,-,-,-,-,-,-,-,-
+113,"d","Region 10 Missouri","",373,32549,882,50466,201,14567,2210,364546,225,37726
+113,"d","","",,,,,,,,,,
+113,"d","Region 11 Arkansas-White-Red","",176,92257,157,7410,71,19777,167,13839,110,12831
+113,"d","Region 12 Texas-Gulf","",130,17732,74,413,206,10035,267,233706,112,974
+113,"d","Region 13 Rio Grande","",225,4739,159,1054,307,25275,464,58179,130,626
+113,"d","Region 14 Upper Colorado","",336,15766,289,4951,139,8136,1497,248588,213,19095
+113,"d","Region 15 Lower Colorado","",35,79,57,295,82,5461,321,17394,40,395
+113,"d","","",,,,,,,,,,
+113,"d","Region 16 Great Basin","",79,8550,70,14827,276,17844,1311,214501,138,6660
+113,"d","Region 17 Pacific Northwest","",167,5855,344,10035,88,2216,2273,182390,523,36167
+113,"d","Region 18 California","",91,17755,188,77774,2228,426853,1296,110152,324,12336
+113,"d","Region 19 Alaska","",-,-,-,-,-,-,-,-,2,"(D)"
+113,"d","Region 20 Hawaii","",14,560,14,"(D)",14,"(D)",17,461,32,502
+113,"c",""
+113,"f","1/  Different methods can be applied to the same acreage and acreage is counted each time a method is applied."

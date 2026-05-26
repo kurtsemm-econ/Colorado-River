@@ -1,0 +1,105 @@
+210,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+210,"t","Table 45.  Irrigation for Nursery and Other Horticultural Crops Grown in the Open:  2023 and 2018 (continued)"
+210,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+210,"h","","","","","","","","","","",""
+210,"h","","","Hydroponics (see text)","Hydroponics (see text)","Hydroponics (see text)","Hydroponics (see text)","Hydroponics (see text)","Hydroponics (see text)","Hydroponics (see text)","Hydroponics (see text)","Hydroponics (see text)"
+210,"h","","","","","","","","","","",""
+210,"h","","","","","","Water source","Water source","Water source","Water source","Water source","Water source"
+210,"h","","","","","","","","","","",""
+210,"h","","","","","","Ground water from wells","Ground water from wells","On-farm surface water","On-farm surface water","Off-farm water (all suppliers)","Off-farm water (all suppliers)"
+210,"h","","","","","Gallons","","","","","",""
+210,"h","","","","Acres","applied","","Gallons applied","","Gallons applied","","Gallons applied"
+210,"h","Geographic area","","Operations","irrigated","(1,000)","Operations","(1,000)","Operations","(1,000)","Operations","(1,000)"
+210,"h","","","","","","","","","","",""
+210,"d","United States","2023",48,273,19085,9,794,25,17531,14,760
+210,"d","","2018","(NA)","(NA)","(NA)","(NA)","(NA)","(NA)","(NA)","(NA)","(NA)"
+210,"d","","",,,,,,,,,
+210,"d","2023 DATA","",,,,,,,,,
+210,"d","","",,,,,,,,,
+210,"d","Alabama","",-,-,-,-,-,-,-,-,-
+210,"d","Alaska","",-,-,-,-,-,-,-,-,-
+210,"d","Arizona","",-,-,-,-,-,-,-,-,-
+210,"d","Arkansas","",-,-,-,-,-,-,-,-,-
+210,"d","California","",14,14,760,-,-,-,-,14,760
+210,"d","","",,,,,,,,,
+210,"d","Colorado","",-,-,-,-,-,-,-,-,-
+210,"d","Connecticut","",-,-,-,-,-,-,-,-,-
+210,"d","Delaware","",-,-,-,-,-,-,-,-,-
+210,"d","Florida","",-,-,-,-,-,-,-,-,-
+210,"d","Georgia","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Hawaii","",-,-,-,-,-,-,-,-,-
+210,"d","Idaho","",-,-,-,-,-,-,-,-,-
+210,"d","Illinois","",-,-,-,-,-,-,-,-,-
+210,"d","Indiana","",-,-,-,-,-,-,-,-,-
+210,"d","Iowa","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Kansas","",-,-,-,-,-,-,-,-,-
+210,"d","Kentucky","",-,-,-,-,-,-,-,-,-
+210,"d","Louisiana","",-,-,-,-,-,-,-,-,-
+210,"d","Maine","",-,-,-,-,-,-,-,-,-
+210,"d","Maryland","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Massachusetts","",-,-,-,-,-,-,-,-,-
+210,"d","Michigan","",-,-,-,-,-,-,-,-,-
+210,"d","Minnesota","",-,-,-,-,-,-,-,-,-
+210,"d","Mississippi","",-,-,-,-,-,-,-,-,-
+210,"d","Missouri","",9,9,794,9,794,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Montana","",-,-,-,-,-,-,-,-,-
+210,"d","Nebraska","",-,-,-,-,-,-,-,-,-
+210,"d","Nevada","",-,-,-,-,-,-,-,-,-
+210,"d","New Hampshire","",-,-,-,-,-,-,-,-,-
+210,"d","New Jersey","",25,250,17531,-,-,25,17531,-,-
+210,"d","","",,,,,,,,,
+210,"d","New Mexico","",-,-,-,-,-,-,-,-,-
+210,"d","New York","",-,-,-,-,-,-,-,-,-
+210,"d","North Carolina","",-,-,-,-,-,-,-,-,-
+210,"d","North Dakota","",-,-,-,-,-,-,-,-,-
+210,"d","Ohio","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Oklahoma","",-,-,-,-,-,-,-,-,-
+210,"d","Oregon","",-,-,-,-,-,-,-,-,-
+210,"d","Pennsylvania","",-,-,-,-,-,-,-,-,-
+210,"d","Rhode Island","",-,-,-,-,-,-,-,-,-
+210,"d","South Carolina","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","South Dakota","",-,-,-,-,-,-,-,-,-
+210,"d","Tennessee","",-,-,-,-,-,-,-,-,-
+210,"d","Texas","",-,-,-,-,-,-,-,-,-
+210,"d","Utah","",-,-,-,-,-,-,-,-,-
+210,"d","Vermont","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Virginia","",-,-,-,-,-,-,-,-,-
+210,"d","Washington","",-,-,-,-,-,-,-,-,-
+210,"d","West Virginia","",-,-,-,-,-,-,-,-,-
+210,"d","Wisconsin","",-,-,-,-,-,-,-,-,-
+210,"d","Wyoming","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Water Resource Regions","",,,,,,,,,
+210,"d","","",,,,,,,,,
+210,"d","Region 01 New England","",-,-,-,-,-,-,-,-,-
+210,"d","Region 02 Mid-Atlantic","",25,250,17531,-,-,25,17531,-,-
+210,"d","Region 03 South Atlantic-Gulf","",-,-,-,-,-,-,-,-,-
+210,"d","Region 04 Great Lakes","",-,-,-,-,-,-,-,-,-
+210,"d","Region 05 Ohio","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Region 06 Tennessee","",-,-,-,-,-,-,-,-,-
+210,"d","Region 07 Upper Mississippi","",-,-,-,-,-,-,-,-,-
+210,"d","Region 08 Lower Mississippi","",-,-,-,-,-,-,-,-,-
+210,"d","Region 09 Souris-Red-Rainy","",-,-,-,-,-,-,-,-,-
+210,"d","Region 10 Missouri","",9,9,794,9,794,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Region 11 Arkansas-White-Red","",-,-,-,-,-,-,-,-,-
+210,"d","Region 12 Texas-Gulf","",-,-,-,-,-,-,-,-,-
+210,"d","Region 13 Rio Grande","",-,-,-,-,-,-,-,-,-
+210,"d","Region 14 Upper Colorado","",-,-,-,-,-,-,-,-,-
+210,"d","Region 15 Lower Colorado","",-,-,-,-,-,-,-,-,-
+210,"d","","",,,,,,,,,
+210,"d","Region 16 Great Basin","",-,-,-,-,-,-,-,-,-
+210,"d","Region 17 Pacific Northwest","",-,-,-,-,-,-,-,-,-
+210,"d","Region 18 California","",14,14,760,-,-,-,-,14,760
+210,"d","Region 19 Alaska","",-,-,-,-,-,-,-,-,-
+210,"d","Region 20 Hawaii","",-,-,-,-,-,-,-,-,-
+210,"c",""
+210,"f","1/  Operations can utilize more than one method of irrigation."

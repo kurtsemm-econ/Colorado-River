@@ -1,0 +1,100 @@
+49,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+49,"t","Table 16.  Energy Expenses for Pumps by Type of Energy Used:  2023 (continued)"
+49,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+49,"h","","","","","","","",""
+49,"h","","Natural gas - con.","Natural gas - con.","Natural gas - con.","Natural gas - con.","Natural gas - con.","Natural gas - con.","Natural gas - con."
+49,"h","","","","","","","",""
+49,"h","","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-","Farms with energy expenses of-"
+49,"h","Geographic area","","","","","","",""
+49,"h","","$1 to","$1,000 to","$2,000 to","$5,000 to","$10,000 to","$20,000 to","$50,000 or"
+49,"h","","$999","$1,999","$4,999","$9,999","$19,999","$49,999","more"
+49,"h","","","","","","","",""
+49,"d","United States",307,233,961,1302,1079,742,801
+49,"d","",,,,,,,
+49,"d","Alabama",37,-,-,-,1,-,-
+49,"d","Alaska",-,-,-,-,-,-,-
+49,"d","Arizona",-,-,-,19,-,-,13
+49,"d","Arkansas",7,19,33,31,21,13,25
+49,"d","California",10,25,13,46,60,9,41
+49,"d","",,,,,,,
+49,"d","Colorado",-,-,3,-,4,27,3
+49,"d","Connecticut",-,-,-,-,-,-,-
+49,"d","Delaware",-,-,-,-,2,-,-
+49,"d","Florida",30,-,-,-,-,-,8
+49,"d","Georgia",-,-,-,27,-,-,-
+49,"d","",,,,,,,
+49,"d","Hawaii",-,-,-,-,-,-,-
+49,"d","Idaho",-,-,-,-,-,-,-
+49,"d","Illinois",-,5,14,-,-,-,-
+49,"d","Indiana",-,-,36,-,4,-,-
+49,"d","Iowa",-,-,1,-,-,-,-
+49,"d","",,,,,,,
+49,"d","Kansas",-,21,228,238,267,236,385
+49,"d","Kentucky",-,-,-,-,-,-,-
+49,"d","Louisiana",-,-,12,-,-,16,-
+49,"d","Maine",16,-,-,-,-,1,-
+49,"d","Maryland",3,-,2,6,2,5,-
+49,"d","",,,,,,,
+49,"d","Massachusetts",53,-,36,35,9,-,-
+49,"d","Michigan",-,-,-,-,-,1,-
+49,"d","Minnesota",-,8,-,-,-,-,-
+49,"d","Mississippi",3,-,-,-,-,-,1
+49,"d","Missouri",-,-,-,-,-,-,-
+49,"d","",,,,,,,
+49,"d","Montana",-,-,-,-,-,-,-
+49,"d","Nebraska",-,58,264,577,457,293,22
+49,"d","Nevada",-,-,-,-,-,-,-
+49,"d","New Hampshire",2,-,-,-,-,-,-
+49,"d","New Jersey",-,-,25,16,24,4,-
+49,"d","",,,,,,,
+49,"d","New Mexico",31,-,146,22,1,23,15
+49,"d","New York",18,-,-,-,18,-,-
+49,"d","North Carolina",-,-,-,-,8,-,-
+49,"d","North Dakota",-,-,-,-,-,-,-
+49,"d","Ohio",14,2,-,-,2,-,-
+49,"d","",,,,,,,
+49,"d","Oklahoma",4,58,60,128,63,11,66
+49,"d","Oregon",7,-,-,-,-,-,-
+49,"d","Pennsylvania",19,-,-,-,-,-,-
+49,"d","Rhode Island",-,-,-,-,-,-,-
+49,"d","South Carolina",-,-,-,-,1,-,-
+49,"d","",,,,,,,
+49,"d","South Dakota",-,-,-,-,-,-,-
+49,"d","Tennessee",-,-,-,-,-,1,-
+49,"d","Texas",15,27,74,157,127,102,221
+49,"d","Utah",22,-,-,-,-,-,-
+49,"d","Vermont",13,-,14,-,-,-,-
+49,"d","",,,,,,,
+49,"d","Virginia",-,-,-,-,-,-,-
+49,"d","Washington",-,-,-,-,-,-,-
+49,"d","West Virginia",-,-,-,-,-,-,-
+49,"d","Wisconsin",-,3,-,-,-,-,-
+49,"d","Wyoming",3,7,-,-,8,-,1
+49,"d","",,,,,,,
+49,"d","Water Resource Regions",,,,,,,
+49,"d","",,,,,,,
+49,"d","Region 01 New England",80,-,36,35,9,1,-
+49,"d","Region 02 Mid-Atlantic",22,-,27,22,46,9,-
+49,"d","Region 03 South Atlantic-Gulf",44,-,-,27,10,-,8
+49,"d","Region 04 Great Lakes",22,-,47,-,4,1,-
+49,"d","Region 05 Ohio",14,2,-,-,2,-,-
+49,"d","",,,,,,,
+49,"d","Region 06 Tennessee",23,-,-,-,-,-,-
+49,"d","Region 07 Upper Mississippi",-,16,18,-,-,-,-
+49,"d","Region 08 Lower Mississippi",3,19,39,31,21,27,8
+49,"d","Region 09 Souris-Red-Rainy",-,-,-,-,-,-,-
+49,"d","Region 10 Missouri",3,85,346,632,573,344,71
+49,"d","",,,,,,,
+49,"d","Region 11 Arkansas-White-Red",26,83,234,396,308,286,601
+49,"d","Region 12 Texas-Gulf",-,3,105,48,45,18,44
+49,"d","Region 13 Rio Grande",31,-,93,46,1,25,15
+49,"d","Region 14 Upper Colorado",-,-,3,-,-,-,-
+49,"d","Region 15 Lower Colorado",-,-,-,19,-,22,13
+49,"d","",,,,,,,
+49,"d","Region 16 Great Basin",22,-,-,-,-,-,-
+49,"d","Region 17 Pacific Northwest",7,-,-,-,-,-,-
+49,"d","Region 18 California",10,25,13,46,60,9,41
+49,"d","Region 19 Alaska",-,-,-,-,-,-,-
+49,"d","Region 20 Hawaii",-,-,-,-,-,-,-
+49,"c",""
+49,"c","See footnote(s) at end of table.","--continued"

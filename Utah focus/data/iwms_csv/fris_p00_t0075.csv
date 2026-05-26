@@ -1,0 +1,102 @@
+75,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+75,"t","Table 19.  Expenditures for Irrigation Infrastructure:  2023 (continued)"
+75,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+75,"h","","","","","","","","","",""
+75,"h","","Land leveling of previously irrigated land during survey year","Land leveling of previously irrigated land during survey year","Land leveling of previously irrigated land during survey year","Land leveling of previously irrigated land during survey year","Land leveling of previously irrigated land during survey year","Land leveling of previously irrigated land during survey year","Land leveling of previously irrigated land during survey year","Land leveling of previously irrigated land during survey year","Land leveling of previously irrigated land during survey year"
+75,"h","","","","","","","","","",""
+75,"h","","","","","","Farms with expenditures of-","Farms with expenditures of-","Farms with expenditures of-","Farms with expenditures of-","Farms with expenditures of-"
+75,"h","","","Irrigated","","","","","","",""
+75,"h","Geographic area","","","","Average","","","","",""
+75,"h","","","acres","","expenditure","$1","$1,000","$10,000","$30,000","$75,000"
+75,"h","","","affected by","Expenditures2/","per farm","to","to","to","to","or"
+75,"h","","Farms","expenditure","($1,000)","(dollars)","$999","$9,999","$29,999","$74,999","more"
+75,"h","","","","","","","","","",""
+75,"d","United States",6901,983793,191178,27703,1539,2831,1435,590,506
+75,"d","",,,,,,,,,
+75,"d","Alabama",29,593,"(D)","(D)",14,14,-,-,1
+75,"d","Alaska",-,-,-,-,-,-,-,-,-
+75,"d","Arizona",269,57152,4898,18207,75,83,49,46,16
+75,"d","Arkansas",312,129472,45619,146215,14,63,86,75,74
+75,"d","California",1748,356225,63678,36429,84,556,717,260,131
+75,"d","",,,,,,,,,
+75,"d","Colorado",350,33696,1152,3292,187,134,24,5,-
+75,"d","Connecticut",18,"(D)",61,3408,8,10,-,-,-
+75,"d","Delaware",3,"(D)",30,10000,-,-,3,-,-
+75,"d","Florida",214,34351,11145,52079,-,153,9,16,36
+75,"d","Georgia",105,17061,2691,25631,27,54,1,-,23
+75,"d","",,,,,,,,,
+75,"d","Hawaii",30,358,1527,50900,14,-,-,2,14
+75,"d","Idaho",333,8219,1799,5401,180,103,40,10,-
+75,"d","Illinois",-,-,-,-,-,-,-,-,-
+75,"d","Indiana",17,"(D)",53,3100,-,17,-,-,-
+75,"d","Iowa",-,-,-,-,-,-,-,-,-
+75,"d","",,,,,,,,,
+75,"d","Kansas",52,26500,450,8654,-,11,41,-,-
+75,"d","Kentucky",-,-,-,-,-,-,-,-,-
+75,"d","Louisiana",265,130615,11992,45254,16,66,75,35,73
+75,"d","Maine",3,"(D)","(D)","(D)",-,2,-,-,1
+75,"d","Maryland",12,60,12,958,5,7,-,-,-
+75,"d","",,,,,,,,,
+75,"d","Massachusetts",43,212,2065,48018,-,11,14,2,16
+75,"d","Michigan",5,20,4,800,5,-,-,-,-
+75,"d","Minnesota",-,-,-,-,-,-,-,-,-
+75,"d","Mississippi",104,28039,4156,39961,4,19,35,26,20
+75,"d","Missouri",79,18181,4505,57025,2,7,29,25,16
+75,"d","",,,,,,,,,
+75,"d","Montana",179,6647,1397,7803,85,75,16,-,3
+75,"d","Nebraska",91,4590,265,2912,-,91,-,-,-
+75,"d","Nevada",92,6396,1179,12811,2,34,49,7,-
+75,"d","New Hampshire",-,-,-,-,-,-,-,-,-
+75,"d","New Jersey",3,600,"(D)","(D)",-,1,-,1,1
+75,"d","",,,,,,,,,
+75,"d","New Mexico",580,12587,4387,7563,171,369,9,-,31
+75,"d","New York",27,675,"(D)","(D)",-,-,27,-,-
+75,"d","North Carolina",36,3579,532,14783,22,-,11,-,3
+75,"d","North Dakota",10,575,8,800,10,-,-,-,-
+75,"d","Ohio",5,401,60,12000,-,-,5,-,-
+75,"d","",,,,,,,,,
+75,"d","Oklahoma",4,400,100,25000,-,-,4,-,-
+75,"d","Oregon",209,7547,2937,14050,67,95,37,5,5
+75,"d","Pennsylvania",-,-,-,-,-,-,-,-,-
+75,"d","Rhode Island",-,-,-,-,-,-,-,-,-
+75,"d","South Carolina",1,"(D)","(D)","(D)",-,1,-,-,-
+75,"d","",,,,,,,,,
+75,"d","South Dakota",55,1514,"(D)","(D)",26,27,2,-,-
+75,"d","Tennessee",1,"(D)","(D)","(D)",-,-,-,1,-
+75,"d","Texas",413,60623,16450,39830,132,128,94,21,38
+75,"d","Utah",738,19799,3704,5019,248,418,50,22,-
+75,"d","Vermont",8,"(D)","(D)","(D)",4,4,-,-,-
+75,"d","",,,,,,,,,
+75,"d","Virginia",8,8,8,1000,-,8,-,-,-
+75,"d","Washington",211,4765,1909,9047,62,123,1,21,4
+75,"d","West Virginia",-,-,-,-,-,-,-,-,-
+75,"d","Wisconsin",33,547,550,16675,-,23,-,10,-
+75,"d","Wyoming",206,11191,580,2815,75,124,7,-,-
+75,"d","",,,,,,,,,
+75,"d","Water Resource Regions",,,,,,,,,
+75,"d","",,,,,,,,,
+75,"d","Region 01 New England",64,302,2278,35596,8,23,14,2,17
+75,"d","Region 02 Mid-Atlantic",53,1403,765,14425,5,16,30,1,1
+75,"d","Region 03 South Atlantic-Gulf",395,55670,14656,37103,65,230,21,16,63
+75,"d","Region 04 Great Lakes",18,429,73,4056,9,4,5,-,-
+75,"d","Region 05 Ohio",17,17,53,3100,-,17,-,-,-
+75,"d","",,,,,,,,,
+75,"d","Region 06 Tennessee",-,-,-,-,-,-,-,-,-
+75,"d","Region 07 Upper Mississippi",46,5587,773,16815,-,24,12,10,-
+75,"d","Region 08 Lower Mississippi",661,280178,62711,94872,18,118,206,151,168
+75,"d","Region 09 Souris-Red-Rainy",5,325,4,800,5,-,-,-,-
+75,"d","Region 10 Missouri",536,72647,3522,6570,160,285,72,16,3
+75,"d","",,,,,,,,,
+75,"d","Region 11 Arkansas-White-Red",156,54538,15004,96178,19,79,16,4,38
+75,"d","Region 12 Texas-Gulf",260,21514,4088,15722,66,108,55,16,15
+75,"d","Region 13 Rio Grande",674,24690,5009,7432,228,366,48,1,31
+75,"d","Region 14 Upper Colorado",329,3769,1609,4890,168,139,-,22,-
+75,"d","Region 15 Lower Colorado",308,83988,7065,22939,99,83,49,46,31
+75,"d","",,,,,,,,,
+75,"d","Region 16 Great Basin",759,24943,3670,4835,205,448,99,7,-
+75,"d","Region 17 Pacific Northwest",854,23799,6851,8022,386,332,91,36,9
+75,"d","Region 18 California",1736,329636,61522,35439,84,559,717,260,116
+75,"d","Region 19 Alaska",-,-,-,-,-,-,-,-,-
+75,"d","Region 20 Hawaii",30,358,1527,50900,14,-,-,2,14
+75,"c",""
+75,"c","See footnote(s) at end of table.","--continued"

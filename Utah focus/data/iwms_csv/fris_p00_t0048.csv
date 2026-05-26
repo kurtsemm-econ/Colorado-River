@@ -1,0 +1,102 @@
+48,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+48,"t","Table 16.  Energy Expenses for Pumps by Type of Energy Used:  2023 (continued)"
+48,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+48,"h","","","","","","","","","",""
+48,"h","","Natural gas","Natural gas","Natural gas","Natural gas","Natural gas","Natural gas","Natural gas","Natural gas","Natural gas"
+48,"h","","","","","","","","","",""
+48,"h","","","","","","","","","Expenses per irrigated acre for","Expenses per irrigated acre for"
+48,"h","","","","Acres in the open","Acres in the open","Square feet under protection","Square feet under protection","","operations with only acres","operations with only acres"
+48,"h","","","","by water source","by water source","by water source","by water source","","in the open (dollars)","in the open (dollars)"
+48,"h","","","","","","","","","",""
+48,"h","","","Pumps","Water from","Surface","Water from","Surface","Expenses","Water from","Surface"
+48,"h","Geographic area","Farms","powered","wells","water","wells","water","($1,000)","wells only","water only"
+48,"h","","","","","","","","","",""
+48,"d","United States",5425,21290,2524877,100102,1701008,32760,169914,65.77,67.89
+48,"d","",,,,,,,,,
+48,"d","Alabama",38,61,"(D)",513,-,-,18,"(D)",6.20
+48,"d","Alaska",-,-,-,-,-,-,-,-,-
+48,"d","Arizona",32,113,9437,3420,-,-,4071,419.10,33.87
+48,"d","Arkansas",149,987,76981,7163,-,-,4577,54.44,53.40
+48,"d","California",204,620,81557,17573,-,-,8231,75.64,31.44
+48,"d","",,,,,,,,,
+48,"d","Colorado",37,138,16971,240,-,-,1564,91.46,50.00
+48,"d","Connecticut",-,-,-,-,-,-,-,-,-
+48,"d","Delaware",2,"(D)","(D)",-,-,-,"(D)","(D)",-
+48,"d","Florida",38,118,5344,"(D)",-,-,572,101.95,128.57
+48,"d","Georgia",27,54,8154,-,-,-,229,28.12,-
+48,"d","",,,,,,,,,
+48,"d","Hawaii",-,-,-,-,-,-,-,-,-
+48,"d","Idaho",-,-,-,-,-,-,-,-,-
+48,"d","Illinois",19,19,2410,-,-,-,61,25.18,-
+48,"d","Indiana",40,40,2504,-,-,-,208,82.99,-
+48,"d","Iowa",1,"(D)","(D)",-,-,-,"(D)","(D)",-
+48,"d","",,,,,,,,,
+48,"d","Kansas",1375,7179,1044954,16041,-,-,61540,59.69,58.44
+48,"d","Kentucky",-,-,-,-,-,-,-,-,-
+48,"d","Louisiana",28,76,7548,-,-,-,597,79.13,-
+48,"d","Maine",17,19,"(D)",-,-,-,"(D)",39.16,-
+48,"d","Maryland",18,25,1564,-,170448,5760,207,96.18,-
+48,"d","",,,,,,,,,
+48,"d","Massachusetts",133,219,"(D)",562,1133280,-,540,-,195.29
+48,"d","Michigan",1,"(D)","(D)","(D)",-,-,"(D)",-,-
+48,"d","Minnesota",8,8,680,-,-,-,11,16.41,-
+48,"d","Mississippi",4,21,"(D)",-,-,27000,"(D)","(D)",-
+48,"d","Missouri",-,-,-,-,-,-,-,-,-
+48,"d","",,,,,,,,,
+48,"d","Montana",-,-,-,-,-,-,-,-,-
+48,"d","Nebraska",1671,4637,455989,6085,-,-,24710,53.55,48.09
+48,"d","Nevada",-,-,-,-,-,-,-,-,-
+48,"d","New Hampshire",2,"(D)","(D)",-,-,-,"(D)","(D)",-
+48,"d","New Jersey",69,113,814,-,"(D)",-,572,661.23,-
+48,"d","",,,,,,,,,
+48,"d","New Mexico",238,546,41997,-,-,-,2594,61.76,-
+48,"d","New York",36,"(D)",18,6750,-,-,280,177.00,41.00
+48,"d","North Carolina",8,8,-,1200,-,-,95,-,79.27
+48,"d","North Dakota",-,-,-,-,-,-,-,-,-
+48,"d","Ohio",18,"(D)",190,-,167280,-,"(D)",-,-
+48,"d","",,,,,,,,,
+48,"d","Oklahoma",390,1353,211345,-,-,-,13106,62.01,-
+48,"d","Oregon",7,7,49,-,-,-,"(D)",138.57,-
+48,"d","Pennsylvania",19,19,95,-,-,-,12,126.60,-
+48,"d","Rhode Island",-,-,-,-,-,-,-,-,-
+48,"d","South Carolina",1,"(D)","(D)",-,-,-,"(D)","(D)",-
+48,"d","",,,,,,,,,
+48,"d","South Dakota",-,-,-,-,-,-,-,-,-
+48,"d","Tennessee",1,"(D)","(D)",-,-,-,"(D)","(D)",-
+48,"d","Texas",723,4709,550362,34560,"(D)",-,45508,82.38,611.57
+48,"d","Utah",22,22,-,110,-,-,11,-,98.00
+48,"d","Vermont",27,"(D)",21,-,"(D)",-,49,"(D)",-
+48,"d","",,,,,,,,,
+48,"d","Virginia",-,-,-,-,-,-,-,-,-
+48,"d","Washington",-,-,-,-,-,-,-,-,-
+48,"d","West Virginia",-,-,-,-,-,-,-,-,-
+48,"d","Wisconsin",3,3,"(D)",-,-,-,5,35.49,-
+48,"d","Wyoming",19,37,"(D)",5530,-,-,219,-,41.63
+48,"d","",,,,,,,,,
+48,"d","Water Resource Regions",,,,,,,,,
+48,"d","",,,,,,,,,
+48,"d","Region 01 New England",161,249,1027,562,"(D)",-,577,41.25,195.29
+48,"d","Region 02 Mid-Atlantic",126,217,3553,6750,220448,5760,1095,200.26,41.00
+48,"d","Region 03 South Atlantic-Gulf",89,198,14148,1578,-,-,931,57.15,77.66
+48,"d","Region 04 Great Lakes",74,76,2324,"(D)",40000,-,286,94.30,-
+48,"d","Region 05 Ohio",18,22,190,-,167280,-,32,-,-
+48,"d","",,,,,,,,,
+48,"d","Region 06 Tennessee",23,46,-,345,-,-,3,-,8.00
+48,"d","Region 07 Upper Mississippi",34,34,3738,-,-,-,88,23.48,-
+48,"d","Region 08 Lower Mississippi",148,752,65786,5963,-,27000,4100,58.30,53.40
+48,"d","Region 09 Souris-Red-Rainy",-,-,-,-,-,-,-,-,-
+48,"d","Region 10 Missouri",2054,6250,630251,13415,-,-,33212,52.58,45.11
+48,"d","",,,,,,,,,
+48,"d","Region 11 Arkansas-White-Red",1934,11380,1598665,48561,-,-,107396,67.70,58.44
+48,"d","Region 12 Texas-Gulf",263,614,81248,-,"(D)",-,6127,75.09,-
+48,"d","Region 13 Rio Grande",211,596,20408,1440,-,-,3174,112.39,611.57
+48,"d","Region 14 Upper Colorado",3,6,-,240,-,-,"(D)",-,50.00
+48,"d","Region 15 Lower Colorado",54,201,21933,3420,-,-,4632,205.92,33.87
+48,"d","",,,,,,,,,
+48,"d","Region 16 Great Basin",22,22,-,"(D)",-,-,11,-,98.00
+48,"d","Region 17 Pacific Northwest",7,7,49,-,-,-,"(D)",138.57,-
+48,"d","Region 18 California",204,620,81557,17573,-,-,8231,75.64,31.44
+48,"d","Region 19 Alaska",-,-,-,-,-,-,-,-,-
+48,"d","Region 20 Hawaii",-,-,-,-,-,-,-,-,-
+48,"c",""
+48,"c","See footnote(s) at end of table.","--continued"

@@ -1,0 +1,107 @@
+146,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+146,"t","Table 39.  Field Water Distribution for Selected Items in the Open:  2023 and 2018 (continued)"
+146,"t","[Excludes area under protection and institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+146,"h","","","","","","","","","","",""
+146,"h","","","Sorghum for grain or seed","Sorghum for grain or seed","Sorghum for grain or seed","Sorghum for grain or seed","Sorghum for grain or seed","Sorghum for grain or seed","Sorghum for grain or seed","Sorghum for grain or seed","Sorghum for grain or seed"
+146,"h","","","","","","","","","","",""
+146,"h","","","","","","","","","","",""
+146,"h","","","","","","Primary method of distribution","Primary method of distribution","Primary method of distribution","Primary method of distribution","Primary method of distribution","Primary method of distribution"
+146,"h","","","","","","Pressure system","Pressure system","Pressure system","Gravity system","Gravity system","Gravity system"
+146,"h","Geographic area","","","","","","","","","",""
+146,"h","","","","","Average","","","Average","","","Average"
+146,"h","","","","Irrigated","acre-feet","","","acre-feet","","","acre-feet"
+146,"h","","","","acres","applied","","","applied","","","applied"
+146,"h","","","Farms","harvested","per acre","Farms","Acres","per acre","Farms","Acres","per acre"
+146,"h","","","","","","","","","","",""
+146,"d","United States","2023",2063,430947,1.1,1714,378958,1.1,349,51989,1.7
+146,"d","","2018",1594,286851,1.3,1220,228197,1.0,374,58654,2.2
+146,"d","","",,,,,,,,,
+146,"d","2023 DATA","",,,,,,,,,
+146,"d","","",,,,,,,,,
+146,"d","Alabama","",-,-,-,-,-,-,-,-,-
+146,"d","Alaska","",-,-,-,-,-,-,-,-,-
+146,"d","Arizona","",1,"(D)","(D)",-,-,-,1,"(D)","(D)"
+146,"d","Arkansas","",32,2512,0.7,3,"(D)",0.7,29,"(D)",0.7
+146,"d","California","",14,12181,2.6,-,-,-,14,12181,2.6
+146,"d","","",,,,,,,,,
+146,"d","Colorado","",197,27398,1.2,129,19291,0.8,68,8107,2.1
+146,"d","Connecticut","",-,-,-,-,-,-,-,-,-
+146,"d","Delaware","",5,638,0.3,5,638,0.3,-,-,-
+146,"d","Florida","",30,150,1.1,30,150,1.1,-,-,-
+146,"d","Georgia","",51,7271,1.0,51,7271,1.0,-,-,-
+146,"d","","",,,,,,,,,
+146,"d","Hawaii","",-,-,-,-,-,-,-,-,-
+146,"d","Idaho","",-,-,-,-,-,-,-,-,-
+146,"d","Illinois","",5,30,0.6,5,30,0.6,-,-,-
+146,"d","Indiana","",35,536,0.2,35,536,0.2,-,-,-
+146,"d","Iowa","",-,-,-,-,-,-,-,-,-
+146,"d","","",,,,,,,,,
+146,"d","Kansas","",524,116808,0.9,504,116208,0.9,20,600,0.3
+146,"d","Kentucky","",-,-,-,-,-,-,-,-,-
+146,"d","Louisiana","",7,980,0.3,7,980,0.3,-,-,-
+146,"d","Maine","",-,-,-,-,-,-,-,-,-
+146,"d","Maryland","",7,391,0.2,7,391,0.2,-,-,-
+146,"d","","",,,,,,,,,
+146,"d","Massachusetts","",-,-,-,-,-,-,-,-,-
+146,"d","Michigan","",-,-,-,-,-,-,-,-,-
+146,"d","Minnesota","",-,-,-,-,-,-,-,-,-
+146,"d","Mississippi","",-,-,-,-,-,-,-,-,-
+146,"d","Missouri","",2,"(D)","(D)",2,"(D)","(D)",-,-,-
+146,"d","","",,,,,,,,,
+146,"d","Montana","",-,-,-,-,-,-,-,-,-
+146,"d","Nebraska","",113,6112,0.7,85,5384,"(D)",28,728,"(D)"
+146,"d","Nevada","",1,"(D)","(D)",1,"(D)","(D)",-,-,-
+146,"d","New Hampshire","",-,-,-,-,-,-,-,-,-
+146,"d","New Jersey","",-,-,-,-,-,-,-,-,-
+146,"d","","",,,,,,,,,
+146,"d","New Mexico","",130,20029,1.6,68,19502,1.5,62,527,2.8
+146,"d","New York","",-,-,-,-,-,-,-,-,-
+146,"d","North Carolina","",-,-,-,-,-,-,-,-,-
+146,"d","North Dakota","",-,-,-,-,-,-,-,-,-
+146,"d","Ohio","",-,-,-,-,-,-,-,-,-
+146,"d","","",,,,,,,,,
+146,"d","Oklahoma","",113,19258,1.1,113,19258,1.1,-,-,-
+146,"d","Oregon","",27,495,1.1,8,476,1.0,19,19,2.0
+146,"d","Pennsylvania","",4,8,0.3,4,8,0.3,-,-,-
+146,"d","Rhode Island","",-,-,-,-,-,-,-,-,-
+146,"d","South Carolina","",1,"(D)","(D)",1,"(D)","(D)",-,-,-
+146,"d","","",,,,,,,,,
+146,"d","South Dakota","",-,-,-,-,-,-,-,-,-
+146,"d","Tennessee","",-,-,-,-,-,-,-,-,-
+146,"d","Texas","",740,213202,1.1,632,187182,1.1,108,26020,1.1
+146,"d","Utah","",24,128,3.0,24,128,3.0,-,-,-
+146,"d","Vermont","",-,-,-,-,-,-,-,-,-
+146,"d","","",,,,,,,,,
+146,"d","Virginia","",-,-,-,-,-,-,-,-,-
+146,"d","Washington","",-,-,-,-,-,-,-,-,-
+146,"d","West Virginia","",-,-,-,-,-,-,-,-,-
+146,"d","Wisconsin","",-,-,-,-,-,-,-,-,-
+146,"d","Wyoming","",-,-,-,-,-,-,-,-,-
+146,"d","","",,,,,,,,,
+146,"d","Water Resource Regions","",,,,,,,,,
+146,"d","","",,,,,,,,,
+146,"d","Region 01 New England","",-,-,-,-,-,-,-,-,-
+146,"d","Region 02 Mid-Atlantic","",16,1037,0.3,16,1037,0.3,-,-,-
+146,"d","Region 03 South Atlantic-Gulf","",82,7621,1.0,82,7621,1.0,-,-,-
+146,"d","Region 04 Great Lakes","",1,"(D)","(D)",1,"(D)","(D)",-,-,-
+146,"d","Region 05 Ohio","",-,-,-,-,-,-,-,-,-
+146,"d","","",,,,,,,,,
+146,"d","Region 06 Tennessee","",-,-,-,-,-,-,-,-,-
+146,"d","Region 07 Upper Mississippi","",39,438,0.1,39,438,0.1,-,-,-
+146,"d","Region 08 Lower Mississippi","",22,"(D)",0.5,12,"(D)","(D)",10,"(D)","(D)"
+146,"d","Region 09 Souris-Red-Rainy","",-,-,-,-,-,-,-,-,-
+146,"d","Region 10 Missouri","",260,34717,0.6,231,33839,0.6,29,878,0.9
+146,"d","","",,,,,,,,,
+146,"d","Region 11 Arkansas-White-Red","",1031,260073,1.2,925,249704,1.1,106,10369,1.8
+146,"d","Region 12 Texas-Gulf","",363,104732,1.1,326,79620,1.1,37,25112,1.1
+146,"d","Region 13 Rio Grande","",182,5097,"(D)",49,3662,2.1,133,1435,"(D)"
+146,"d","Region 14 Upper Colorado","",-,-,-,-,-,-,-,-,-
+146,"d","Region 15 Lower Colorado","",1,"(D)","(D)",-,-,-,1,"(D)","(D)"
+146,"d","","",,,,,,,,,
+146,"d","Region 16 Great Basin","",25,728,1.3,25,728,1.3,-,-,-
+146,"d","Region 17 Pacific Northwest","",27,495,1.1,8,476,1.0,19,19,2.0
+146,"d","Region 18 California","",14,12181,2.6,-,-,-,14,12181,2.6
+146,"d","Region 19 Alaska","",-,-,-,-,-,-,-,-,-
+146,"d","Region 20 Hawaii","",-,-,-,-,-,-,-,-,-
+146,"c",""
+146,"c","See footnote(s) at end of table.","--continued"

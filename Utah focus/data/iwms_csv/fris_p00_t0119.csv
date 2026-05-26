@@ -1,0 +1,104 @@
+119,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+119,"t","Table 35.  Estimated Quantity of Water Applied in the Open Using Only One Method of Distribution:  2023 and 2018 (continued)"
+119,"t","[Excludes area under protection and institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+119,"h","","","","","","","",""
+119,"h","","","Only drip, trickle, or low-flow","Only drip, trickle, or low-flow","Only drip, trickle, or low-flow","","",""
+119,"h","","","micro sprinkler systems","micro sprinkler systems","micro sprinkler systems","Only hydroponics (see text)","Only hydroponics (see text)","Only hydroponics (see text)"
+119,"h","","","","","","","",""
+119,"h","","","","","Average","","","Average"
+119,"h","","","","","acre-","","","acre-"
+119,"h","","","","Acres","feet","","Acres","feet"
+119,"h","Geographic area","","Farms","irrigated1/","per acre","Farms","irrigated1/","per acre"
+119,"h","","","","","","","",""
+119,"d","United States","2023",43108,3887092,2.2,63,957,0.5
+119,"d","","2018",44753,3776584,2.1,"(NA)","(NA)","(NA)"
+119,"d","","",,,,,,
+119,"d","2023 DATA","",,,,,,
+119,"d","","",,,,,,
+119,"d","Alabama","",343,2637,0.9,-,-,-
+119,"d","Alaska","",102,156,0.9,-,-,-
+119,"d","Arizona","",427,35089,3.0,-,-,-
+119,"d","Arkansas","",209,1302,0.5,-,-,-
+119,"d","California","",18871,2770611,2.6,-,-,-
+119,"d","","",,,,,,
+119,"d","Colorado","",413,3447,2.4,-,-,-
+119,"d","Connecticut","",174,1740,1.1,-,-,-
+119,"d","Delaware","",58,986,0.8,-,-,-
+119,"d","Florida","",2753,359164,1.2,-,-,-
+119,"d","Georgia","",1469,91106,0.7,-,-,-
+119,"d","","",,,,,,
+119,"d","Hawaii","",706,11602,1.6,15,135,1.7
+119,"d","Idaho","",404,15321,1.3,-,-,-
+119,"d","Illinois","",291,7569,0.6,-,-,-
+119,"d","Indiana","",287,990,0.4,-,-,-
+119,"d","Iowa","",206,915,0.9,-,-,-
+119,"d","","",,,,,,
+119,"d","Kansas","",348,11572,1.0,-,-,-
+119,"d","Kentucky","",502,1991,1.0,-,-,-
+119,"d","Louisiana","",180,2900,0.5,-,-,-
+119,"d","Maine","",120,1352,0.3,-,-,-
+119,"d","Maryland","",246,7936,0.4,-,-,-
+119,"d","","",,,,,,
+119,"d","Massachusetts","",392,2379,0.4,14,563,0.3
+119,"d","Michigan","",1151,35270,0.7,-,-,-
+119,"d","Minnesota","",197,1125,0.5,-,-,-
+119,"d","Mississippi","",190,2477,0.6,-,-,-
+119,"d","Missouri","",450,7639,0.8,9,9,1.0
+119,"d","","",,,,,,
+119,"d","Montana","",145,603,1.9,-,-,-
+119,"d","Nebraska","",266,4645,0.9,-,-,-
+119,"d","Nevada","",90,158,1.4,-,-,-
+119,"d","New Hampshire","",99,278,0.7,-,-,-
+119,"d","New Jersey","",291,9337,0.5,25,250,0.3
+119,"d","","",,,,,,
+119,"d","New Mexico","",357,3073,3.2,-,-,-
+119,"d","New York","",754,21510,0.5,-,-,-
+119,"d","North Carolina","",624,10062,0.7,-,-,-
+119,"d","North Dakota","",44,143,0.9,-,-,-
+119,"d","Ohio","",621,3344,0.6,-,-,-
+119,"d","","",,,,,,
+119,"d","Oklahoma","",170,1566,0.9,-,-,-
+119,"d","Oregon","",1639,63779,1.6,-,-,-
+119,"d","Pennsylvania","",1072,12567,0.9,-,-,-
+119,"d","Rhode Island","",55,212,0.8,-,-,-
+119,"d","South Carolina","",437,14421,0.6,-,-,-
+119,"d","","",,,,,,
+119,"d","South Dakota","",112,366,0.9,-,-,-
+119,"d","Tennessee","",353,6228,2.4,-,-,-
+119,"d","Texas","",2004,170112,1.4,-,-,-
+119,"d","Utah","",128,1059,1.8,-,-,-
+119,"d","Vermont","",146,377,0.8,-,-,-
+119,"d","","",,,,,,
+119,"d","Virginia","",460,3575,0.8,-,-,-
+119,"d","Washington","",2181,179653,1.9,-,-,-
+119,"d","West Virginia","",130,850,0.7,-,-,-
+119,"d","Wisconsin","",411,1862,0.8,-,-,-
+119,"d","Wyoming","",30,36,1.1,-,-,-
+119,"d","","",,,,,,
+119,"d","Water Resource Regions","",,,,,,
+119,"d","","",,,,,,
+119,"d","Region 01 New England","",868,5982,0.6,14,563,0.3
+119,"d","Region 02 Mid-Atlantic","",2370,49403,0.6,25,250,0.3
+119,"d","Region 03 South Atlantic-Gulf","",5624,479514,1.0,-,-,-
+119,"d","Region 04 Great Lakes","",1915,43657,0.6,-,-,-
+119,"d","Region 05 Ohio","",1507,5746,0.8,-,-,-
+119,"d","","",,,,,,
+119,"d","Region 06 Tennessee","",405,6484,2.3,-,-,-
+119,"d","Region 07 Upper Mississippi","",1034,11256,0.6,-,-,-
+119,"d","Region 08 Lower Mississippi","",316,3753,0.5,-,-,-
+119,"d","Region 09 Souris-Red-Rainy","",28,145,0.8,-,-,-
+119,"d","Region 10 Missouri","",1328,19143,0.9,9,9,1.0
+119,"d","","",,,,,,
+119,"d","Region 11 Arkansas-White-Red","",745,16296,1.2,-,-,-
+119,"d","Region 12 Texas-Gulf","",1774,162924,1.4,-,-,-
+119,"d","Region 13 Rio Grande","",394,3745,2.8,-,-,-
+119,"d","Region 14 Upper Colorado","",144,1135,3.0,-,-,-
+119,"d","Region 15 Lower Colorado","",470,48594,3.1,-,-,-
+119,"d","","",,,,,,
+119,"d","Region 16 Great Basin","",178,1143,1.8,-,-,-
+119,"d","Region 17 Pacific Northwest","",4331,259233,1.8,-,-,-
+119,"d","Region 18 California","",18869,2757181,2.6,-,-,-
+119,"d","Region 19 Alaska","",102,156,0.9,-,-,-
+119,"d","Region 20 Hawaii","",706,11602,1.6,15,135,1.7
+119,"c",""
+119,"f","1/  Acres represent the acres of land with coverage by at least one of the systems. Acres are not double counted if multiple systems exist on the same acreage."

@@ -1,0 +1,50 @@
+194,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+194,"t","Table 41.  Irrigated Items in the Open by Primary Method of Water Distribution – United States:  2023 (continued)"
+194,"t","[Excludes area under protection and institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+194,"h","","","","","","","","","","",""
+194,"h","","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con.","Gravity irrigation distribution systems1/ - con."
+194,"h","","","","","","","","","","",""
+194,"h","","Controlled flooding within","Controlled flooding within","Controlled flooding within field","Controlled flooding within field","Controlled flooding","Controlled flooding","Uncontrolled flooding of rangeland,","Uncontrolled flooding of rangeland,","",""
+194,"h","","field borders from lined","field borders from lined","borders from poly pipe, lay-flat","borders from poly pipe, lay-flat","within field borders","within field borders","pastureland, etc. including open","pastureland, etc. including open","Other","Other"
+194,"h","","open ditches","open ditches","tubing, or above ground pipe","tubing, or above ground pipe","from underground pipe","from underground pipe","discharge from well or pump","discharge from well or pump","gravity systems","gravity systems"
+194,"h","","","","","","","","","","",""
+194,"h","","Percent","Percent","Percent","Percent","Percent","Percent","Percent","Percent","Percent","Percent"
+194,"h","","of","of","of","of","of","of","of","of","of","of"
+194,"h","Irrigated item","farms","acres2/","farms","acres2/","farms","acres2/","farms","acres2/","farms","acres2/"
+194,"h","","","","","","","","","","",""
+194,"d","Corn for grain or seed",0.3,0.1,"(Z)","(Z)",-,-,-,-,"(Z)","(Z)"
+194,"d","Corn for silage or greenchop",3.5,2.9,1.3,1.5,4.2,6.7,-,-,-,-
+194,"d","Sorghum for grain or seed",-,-,0.2,0.7,1.3,0.2,-,-,-,-
+194,"d","Wheat for grain or seed",2.0,1.7,"(Z)","(D)",0.1,"(D)",0.4,0.1,-,-
+194,"d","Soybeans for beans",0.1,"(Z)",0.1,"(Z)",-,-,-,-,"(Z)","(Z)"
+194,"d","Beans, dry edible",-,-,-,-,-,-,-,-,-,-
+194,"d","Rice",6.9,5.8,23.3,28.1,19.2,18.9,0.5,0.8,-,-
+194,"d","Other small grains",,,,,,,,,,
+194,"d"," (barley, oats, rye, etc.)",4.4,2.8,2.2,2.6,1.9,2.8,1.2,0.3,-,-
+194,"d","Alfalfa and alfalfa mixtures",,,,,,,,,,
+194,"d"," (dry hay, greenchop,",,,,,,,,,,
+194,"d"," and silage)",5.1,8.7,2.6,1.5,1.8,2.3,3.6,2.3,0.8,0.8
+194,"d","All other hay (dry hay,",,,,,,,,,,
+194,"d"," greenchop, and silage)",2.7,3.3,3.2,1.2,1.4,2.5,8.8,10.5,1.1,0.8
+194,"d","Peanuts",-,-,-,-,-,-,-,-,-,-
+194,"d","Cotton",1.1,0.5,0.6,0.6,-,-,-,-,-,-
+194,"d","Land in vegetables",0.4,0.4,0.2,"(Z)",0.6,0.1,0.2,"(D)",0.2,"(D)"
+194,"d","Selected vegetables:",,,,,,,,,,
+194,"d","  Sweet corn",-,-,"(Z)","(D)",0.4,"(Z)",-,-,0.2,"(D)"
+194,"d","  Tomatoes in the open",-,-,0.3,"(Z)",0.6,0.2,0.1,"(Z)",0.1,"(Z)"
+194,"d","  Lettuce and romaine",0.4,"(D)",-,-,-,-,0.1,"(Z)",-,-
+194,"d","  Potatoes, excluding",,,,,,,,,,
+194,"d","   sweet potatoes",-,-,0.1,"(Z)",-,-,-,-,-,-
+194,"d","All berries",0.4,1.7,0.2,0.1,0.2,0.7,-,-,0.3,0.2
+194,"d","Land in orchards, vineyards,",,,,,,,,,,
+194,"d"," and nut trees",0.8,0.6,0.8,0.7,2.1,1.4,0.3,0.2,0.2,"(Z)"
+194,"d","Nursery and other",,,,,,,,,,
+194,"d"," horticultural crops",0.1,0.2,"(Z)",0.1,"(Z)","(Z)",0.1,"(Z)",0.4,"(Z)"
+194,"d","All other crops",0.9,2.3,"(Z)","(D)",1.3,"(D)",-,-,0.6,13.3
+194,"d","Irrigated pastureland, all types",2.8,1.6,2.1,0.9,1.9,2.1,16.3,25.0,1.2,1.1
+194,"d","All other irrigated land types such as",,,,,,,,,,
+194,"d"," failed cropland, idle land, and land in",,,,,,,,,,
+194,"d"," summer fallow (see text)",0.7,"(D)",0.2,"(Z)",1.5,1.5,5.6,3.0,0.6,"(Z)"
+194,"c",""
+194,"f","1/  For each irrigated crop, percentages are calculated by evaluating each primary method as a percentage of all primary methods."
+194,"f","2/  The sum of percent acres irrigated across systems for a crop may not add to 100 percent."

@@ -1,0 +1,39 @@
+56,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+56,"t","Table 17.  Solar Pumps and Other Pumps Without Direct Energy Expense:  2023"
+56,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+56,"h","","","","","","","","","",""
+56,"h","","","","","Pumped well water only","Pumped well water only","Pumped well water only","Pumped surface water only","Pumped surface water only","Pumped surface water only"
+56,"h","","","","Total","","","","","",""
+56,"h","","","Pumps","acres","","Pumps","Acres","","Pumps","Acres"
+56,"h","Geographic area","Farms","powered","irrigated1/","Farms2/","powered","irrigated","Farms2/","powered","irrigated"
+56,"h","","","","","","","","","",""
+56,"d","United States",3278,6386,302238,2337,3951,141654,758,1166,54015
+56,"d","",,,,,,,,,
+56,"d","Water Resource Regions",,,,,,,,,
+56,"d","",,,,,,,,,
+56,"d","Region 01 New England",110,132,246,103,125,"(D)",7,7,"(D)"
+56,"d","Region 02 Mid-Atlantic",100,173,751,80,153,731,20,20,20
+56,"d","Region 03 South Atlantic-Gulf",164,860,4966,103,590,2794,31,240,2052
+56,"d","Region 04 Great Lakes",132,219,3774,132,219,3774,-,-,-
+56,"d","Region 05 Ohio",113,113,280,39,39,43,74,74,237
+56,"d","",,,,,,,,,
+56,"d","Region 06 Tennessee",79,96,83,62,62,"(D)",-,-,-
+56,"d","Region 07 Upper Mississippi",105,147,205,71,89,155,26,26,"(D)"
+56,"d","Region 08 Lower Mississippi",11,11,25,11,11,25,-,-,-
+56,"d","Region 09 Souris-Red-Rainy",-,-,-,-,-,-,-,-,-
+56,"d","Region 10 Missouri",89,89,466,26,26,20,63,63,446
+56,"d","",,,,,,,,,
+56,"d","Region 11 Arkansas-White-Red",129,259,4834,90,211,4766,37,44,58
+56,"d","Region 12 Texas-Gulf",67,98,2082,64,95,2079,3,3,3
+56,"d","Region 13 Rio Grande",128,163,1924,34,38,123,94,125,1801
+56,"d","Region 14 Upper Colorado",55,55,318,21,21,21,34,34,297
+56,"d","Region 15 Lower Colorado",241,322,2482,220,301,2461,21,21,21
+56,"d","",,,,,,,,,
+56,"d","Region 16 Great Basin",19,37,30628,12,30,20015,7,7,10613
+56,"d","Region 17 Pacific Northwest",204,274,4427,36,46,986,166,226,3431
+56,"d","Region 18 California",1446,3247,244569,1174,1836,103294,148,244,34897
+56,"d","Region 19 Alaska",25,29,8,21,21,3,4,8,4
+56,"d","Region 20 Hawaii",61,62,169,38,38,115,23,24,54
+56,"c",""
+56,"f","1/  Total may include areas irrigated by both surface and ground water, which can result in double counting."
+56,"f","2/  Farm counts exclude farms with both well water and surface water used. The sum of the individuals may not equal the total as a result."

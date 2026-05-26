@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.Rhistory
+.ipynb_checkpoints/
+
+Utah focus/data/utah_counties_2024/

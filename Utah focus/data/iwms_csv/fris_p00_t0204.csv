@@ -1,0 +1,102 @@
+204,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+204,"t","Table 44.  Irrigated Horticultural Operations by Selected Crops Irrigated:  2023 and 2018 (continued)"
+204,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+204,"h","","","","","","","",""
+204,"h","","","Other horticultural crops","Other horticultural crops","Other horticultural crops","Other horticultural crops","Other horticultural crops","Other horticultural crops"
+204,"h","","","","","","","",""
+204,"h","","","In the open","In the open","In the open","Under protection","Under protection","Under protection"
+204,"h","Geographic area","","","","","","",""
+204,"h","","","","","","","","Square feet"
+204,"h","","","Operations","Acres","Acres irrigated","Operations","Square feet","irrigated"
+204,"h","","","","","","","",""
+204,"d","United States","2023",1026,3334,3011,751,2999921,2999921
+204,"d","","2018",363,2341,2335,297,3106647,3106647
+204,"d","","",,,,,,
+204,"d","2023 DATA","",,,,,,
+204,"d","","",,,,,,
+204,"d","Alabama","",-,-,-,17,68000,68000
+204,"d","Alaska","",-,-,-,-,-,-
+204,"d","Arizona","",-,-,-,-,-,-
+204,"d","Arkansas","",-,-,-,-,-,-
+204,"d","California","",79,97,92,64,90920,90920
+204,"d","","",,,,,,
+204,"d","Colorado","",-,-,-,5,30000,30000
+204,"d","Connecticut","",16,65,"(D)",-,-,-
+204,"d","Delaware","",-,-,-,2,"(D)","(D)"
+204,"d","Florida","",60,"(D)","(D)",69,793300,793300
+204,"d","Georgia","",-,-,-,-,-,-
+204,"d","","",,,,,,
+204,"d","Hawaii","",71,"(D)","(D)",23,7400,7400
+204,"d","Idaho","",12,35,35,12,16716,16716
+204,"d","Illinois","",79,"(D)","(D)",14,31500,31500
+204,"d","Indiana","",53,110,110,2,"(D)","(D)"
+204,"d","Iowa","",-,-,-,-,-,-
+204,"d","","",,,,,,
+204,"d","Kansas","",-,-,-,1,"(D)","(D)"
+204,"d","Kentucky","",7,2,2,6,72000,72000
+204,"d","Louisiana","",-,-,-,26,33280,33280
+204,"d","Maine","",-,-,-,27,98820,98820
+204,"d","Maryland","",-,-,-,18,223210,223210
+204,"d","","",,,,,,
+204,"d","Massachusetts","",45,185,185,-,-,-
+204,"d","Michigan","",41,426,216,93,195720,195720
+204,"d","Minnesota","",-,-,-,16,3520,3520
+204,"d","Mississippi","",-,-,-,5,1170,1170
+204,"d","Missouri","",44,"(D)","(D)",7,8050,8050
+204,"d","","",,,,,,
+204,"d","Montana","",-,-,-,-,-,-
+204,"d","Nebraska","",-,-,-,3,30000,30000
+204,"d","Nevada","",10,3,3,3,1500,1500
+204,"d","New Hampshire","",11,"(D)","(D)",7,7000,7000
+204,"d","New Jersey","",24,"(D)","(D)",23,3450,3450
+204,"d","","",,,,,,
+204,"d","New Mexico","",-,-,-,3,7200,7200
+204,"d","New York","",93,"(D)","(D)",-,-,-
+204,"d","North Carolina","",59,86,86,97,96220,96220
+204,"d","North Dakota","",-,-,-,-,-,-
+204,"d","Ohio","",42,100,100,36,78840,78840
+204,"d","","",,,,,,
+204,"d","Oklahoma","",17,17,17,17,233275,233275
+204,"d","Oregon","",59,985,958,38,186050,186050
+204,"d","Pennsylvania","",40,78,78,12,273140,273140
+204,"d","Rhode Island","",2,"(D)","(D)",-,-,-
+204,"d","South Carolina","",-,-,-,36,34200,34200
+204,"d","","",,,,,,
+204,"d","South Dakota","",-,-,-,-,-,-
+204,"d","Tennessee","",-,-,-,-,-,-
+204,"d","Texas","",94,166,"(D)",17,31000,31000
+204,"d","Utah","",-,-,-,2,"(D)","(D)"
+204,"d","Vermont","",14,"(D)","(D)",-,-,-
+204,"d","","",,,,,,
+204,"d","Virginia","",16,14,14,-,-,-
+204,"d","Washington","",32,42,20,28,65200,65200
+204,"d","West Virginia","",6,"(D)","(D)",-,-,-
+204,"d","Wisconsin","",-,-,-,20,200000,200000
+204,"d","Wyoming","",-,-,-,2,"(D)","(D)"
+204,"d","","",,,,,,
+204,"d","Water Resource Regions","",,,,,,
+204,"d","","",,,,,,
+204,"d","Region 01 New England","",74,263,"(D)",34,105820,105820
+204,"d","Region 02 Mid-Atlantic","",156,467,467,55,501800,501800
+204,"d","Region 03 South Atlantic-Gulf","",119,236,236,221,992170,992170
+204,"d","Region 04 Great Lakes","",92,470,260,93,195720,195720
+204,"d","Region 05 Ohio","",88,195,195,38,86040,86040
+204,"d","","",,,,,,
+204,"d","Region 06 Tennessee","",-,-,-,-,-,-
+204,"d","Region 07 Upper Mississippi","",94,"(D)","(D)",50,235020,235020
+204,"d","Region 08 Lower Mississippi","",-,-,-,35,106000,106000
+204,"d","Region 09 Souris-Red-Rainy","",-,-,-,-,-,-
+204,"d","Region 10 Missouri","",29,17,17,10,38050,38050
+204,"d","","",,,,,,
+204,"d","Region 11 Arkansas-White-Red","",24,23,18,18,237235,237235
+204,"d","Region 12 Texas-Gulf","",84,141,118,17,31000,31000
+204,"d","Region 13 Rio Grande","",3,18,"(D)",3,7200,7200
+204,"d","Region 14 Upper Colorado","",-,-,-,9,96080,96080
+204,"d","Region 15 Lower Colorado","",-,-,-,-,-,-
+204,"d","","",,,,,,
+204,"d","Region 16 Great Basin","",6,"(D)","(D)",3,1500,1500
+204,"d","Region 17 Pacific Northwest","",103,1063,1013,78,267966,267966
+204,"d","Region 18 California","",83,98,93,64,90920,90920
+204,"d","Region 19 Alaska","",-,-,-,-,-,-
+204,"d","Region 20 Hawaii","",71,"(D)","(D)",23,7400,7400
+204,"c",""

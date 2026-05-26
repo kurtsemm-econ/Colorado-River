@@ -1,0 +1,93 @@
+190,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+190,"t","Table 41.  Irrigated Items in the Open by Primary Method of Water Distribution – United States:  2023"
+190,"t","[Excludes area under protection and institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+190,"h","","","","","","",""
+190,"h","","","","","","",""
+190,"h","","","","","","",""
+190,"h","","","","","","",""
+190,"h","","","","","","",""
+190,"h","","All methods","All methods","Pressure systems","Pressure systems","Gravity systems","Gravity systems"
+190,"h","","","","","","",""
+190,"h","","","","","","",""
+190,"h","","","","","","",""
+190,"h","Irrigated item","Farms","Acres","Farms","Acres","Farms","Acres"
+190,"h","","","","","","",""
+190,"d","Corn for grain or seed",30089,11641724,25243,9701551,4846,1940173
+190,"d","Corn for silage or greenchop",6819,1909521,4297,1252923,2522,656598
+190,"d","Sorghum for grain or seed",2063,430947,1714,378958,349,51989
+190,"d","Wheat for grain or seed",7960,2143635,6441,1863002,1519,280633
+190,"d","Soybeans for beans",20417,8190426,15968,4068288,4449,4122138
+190,"d","Beans, dry edible",1647,314147,1161,269005,486,45142
+190,"d","Rice",3550,2268904,70,45644,3480,2223260
+190,"d","Other small grains",,,,,,
+190,"d"," (barley, oats, rye, etc.)",4689,1141657,3222,860715,1467,280942
+190,"d","Alfalfa and alfalfa mixtures",,,,,,
+190,"d"," (dry hay, greenchop,",,,,,,
+190,"d"," and silage)",39673,5408531,22149,3368679,17524,2039852
+190,"d","All other hay (dry hay,",,,,,,
+190,"d"," greenchop, and silage)",25421,3196249,13110,1509007,12311,1687242
+190,"d","Peanuts",1875,540245,1815,514215,60,26030
+190,"d","Cotton",5397,2584479,4015,1625955,1382,958524
+190,"d","Land in vegetables",23547,2986059,21379,2657770,2168,328289
+190,"d","Selected vegetables:",,,,,,
+190,"d","  Sweet corn",5639,316789,5135,286149,504,30640
+190,"d","  Tomatoes in the open",9200,394318,8626,378905,574,15413
+190,"d","  Lettuce and romaine",5352,309785,4968,230257,384,79527
+190,"d","  Potatoes, excluding",,,,,,
+190,"d","   sweet potatoes",5661,920681,5386,916235,275,4446
+190,"d","All berries",11008,246361,10367,232604,641,13757
+190,"d","Land in orchards, vineyards,",,,,,,
+190,"d"," and nut trees",48784,5105937,42735,4756489,6049,349449
+190,"d","Nursery and other",,,,,,
+190,"d"," horticultural crops",17491,598980,16922,582360,569,16619
+190,"d","All other crops",6890,1452288,5720,773753,1170,678535
+190,"d","Irrigated pastureland, all types",38715,3043010,18156,999499,20559,2043511
+190,"d","All other irrigated land types such as",,,,,,
+190,"d"," failed cropland, idle land, and land in",,,,,,
+190,"d"," summer fallow (see text)",3984,482367,2866,356831,1118,125536
+190,"h","","","","","","","","","","",""
+190,"h","","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/","Pressure irrigation distribution systems1/"
+190,"h","","","","","","","","","","",""
+190,"h","","","","","","","","","","",""
+190,"h","","","","Solid or","Solid or","Side roll or","Side roll or","","","Low-flow irrigation (drip,","Low-flow irrigation (drip,"
+190,"h","","Hand move","Hand move","permanent set","permanent set","wheel line","wheel line","Big gun","Big gun","trickle, or micro sprinklers)","trickle, or micro sprinklers)"
+190,"h","","","","","","","","","","",""
+190,"h","","Percent","Percent","Percent","Percent","Percent","Percent","Percent","Percent","Percent","Percent"
+190,"h","","of","of","of","of","of","of","of","of","of","of"
+190,"h","Irrigated item","farms","acres2/","farms","acres2/","farms","acres2/","farms","acres2/","farms","acres2/"
+190,"h","","","","","","","","","","",""
+190,"d","Corn for grain or seed",0.3,"(Z)",0.3,0.5,0.6,0.2,1.3,0.1,1.2,0.3
+190,"d","Corn for silage or greenchop",0.7,"(Z)",0.4,"(Z)",1.0,0.9,4.7,2.0,1.4,0.9
+190,"d","Sorghum for grain or seed",0.1,"(D)",1.1,0.2,1.4,0.1,1.1,"(D)",3.4,3.5
+190,"d","Wheat for grain or seed",0.1,"(Z)",0.7,0.3,6.3,3.3,1.5,0.2,2.2,1.2
+190,"d","Soybeans for beans",0.1,"(Z)",0.5,0.3,0.6,0.1,1.3,0.2,1.0,0.2
+190,"d","Beans, dry edible",2.4,0.2,2.4,0.7,5.0,3.2,0.5,0.3,7.6,4.9
+190,"d","Rice",0.4,0.5,-,-,-,-,-,-,-,-
+190,"d","Other small grains",,,,,,,,,,
+190,"d"," (barley, oats, rye, etc.)",3.4,0.3,1.4,2.7,12.3,4.5,3.1,0.9,0.7,0.6
+190,"d","Alfalfa and alfalfa mixtures",,,,,,,,,,
+190,"d"," (dry hay, greenchop,",,,,,,,,,,
+190,"d"," and silage)",5.8,0.4,1.1,0.5,15.8,8.8,1.9,0.8,0.7,1.2
+190,"d","All other hay (dry hay,",,,,,,,,,,
+190,"d"," greenchop, and silage)",6.8,1.0,2.8,1.1,11.3,4.2,3.9,1.6,1.0,0.4
+190,"d","Peanuts",-,-,0.2,0.1,1.4,0.3,1.5,0.5,4.9,2.5
+190,"d","Cotton",-,-,0.9,0.2,0.5,"(D)","(Z)","(D)",9.4,7.7
+190,"d","Land in vegetables",18.9,0.5,4.5,4.6,1.2,1.7,2.9,2.1,50.4,32.4
+190,"d","Selected vegetables:",,,,,,,,,,
+190,"d","  Sweet corn",20.5,0.5,6.4,0.9,0.9,1.2,9.4,7.3,37.3,3.7
+190,"d","  Tomatoes in the open",19.2,0.2,4.5,1.1,"(Z)","(D)",1.3,0.2,63.8,93.7
+190,"d","  Lettuce and romaine",17.4,5.5,6.0,7.1,0.7,"(D)",1.4,"(D)",60.5,52.8
+190,"d","  Potatoes, excluding",,,,,,,,,,
+190,"d","   sweet potatoes",18.6,0.4,6.3,0.7,0.5,3.3,3.0,0.7,44.0,1.8
+190,"d","All berries",12.6,1.7,15.4,28.1,0.3,0.1,0.9,1.8,60.6,58.6
+190,"d","Land in orchards, vineyards,",,,,,,,,,,
+190,"d"," and nut trees",5.8,0.2,11.1,10.0,0.2,0.1,0.3,0.1,67.9,81.8
+190,"d","Nursery and other",,,,,,,,,,
+190,"d"," horticultural crops",26.6,3.5,12.8,11.2,1.6,5.0,3.0,8.9,43.9,27.9
+190,"d","All other crops",12.2,0.3,4.9,0.9,5.5,5.2,6.0,5.2,29.8,6.8
+190,"d","Irrigated pastureland, all types",15.2,1.8,7.2,0.9,7.3,3.9,4.1,1.9,1.5,7.6
+190,"d","All other irrigated land types such as",,,,,,,,,,
+190,"d"," failed cropland, idle land, and land in",,,,,,,,,,
+190,"d"," summer fallow (see text)",7.1,0.2,6.9,1.1,5.9,2.1,3.4,2.4,14.9,4.5
+190,"c",""
+190,"c","See footnote(s) at end of table.","--continued"

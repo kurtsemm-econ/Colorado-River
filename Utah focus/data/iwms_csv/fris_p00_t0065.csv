@@ -1,0 +1,102 @@
+65,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+65,"t","Table 19.  Expenditures for Irrigation Infrastructure:  2023 (continued)"
+65,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+65,"h","","","","","","","","",""
+65,"h","","New well construction or deepening of wells during survey year - con.","New well construction or deepening of wells during survey year - con.","New well construction or deepening of wells during survey year - con.","New well construction or deepening of wells during survey year - con.","New well construction or deepening of wells during survey year - con.","New well construction or deepening of wells during survey year - con.","New well construction or deepening of wells during survey year - con.","New well construction or deepening of wells during survey year - con."
+65,"h","","","","","","","","",""
+65,"h","","Primary purpose of expenditures","Primary purpose of expenditures","Primary purpose of expenditures","Primary purpose of expenditures","Primary purpose of expenditures","Primary purpose of expenditures","Primary purpose of expenditures","Primary purpose of expenditures"
+65,"h","","","","","","","","",""
+65,"h","Geographic area","","","","","","","Scheduled replacement","Scheduled replacement"
+65,"h","","New expansion","New expansion","Water conservation","Water conservation","Energy conservation","Energy conservation","or maintenance","or maintenance"
+65,"h","","","","","","","","",""
+65,"h","","Acres","Dollars","Acres","Dollars","Acres","Dollars","Acres","Dollars"
+65,"h","","","","","","","","",""
+65,"d","United States",299564,128459314,77761,35417610,28388,7591000,769812,256725863
+65,"d","",,,,,,,,
+65,"d","Alabama",-,-,-,-,-,-,-,-
+65,"d","Alaska",-,-,-,-,-,-,-,-
+65,"d","Arizona","(D)",1414033,"(D)",60000,-,-,50793,12307217
+65,"d","Arkansas",17729,3064485,4083,393500,4543,426000,64567,7687500
+65,"d","California",140069,68259832,22727,19889850,4320,4500000,227494,131849149
+65,"d","",,,,,,,,
+65,"d","Colorado",14,208000,3300,550000,-,-,13116,5909000
+65,"d","Connecticut","(D)","(D)","(D)","(D)",-,-,3,28500
+65,"d","Delaware",750,240000,3,14439,-,-,1219,219070
+65,"d","Florida",3355,2022587,-,-,-,-,64578,5500529
+65,"d","Georgia","(D)",1861000,-,-,-,-,"(D)",3303400
+65,"d","",,,,,,,,
+65,"d","Hawaii",102,540960,-,-,-,-,-,-
+65,"d","Idaho",1498,3880430,910,214000,12516,1000000,4150,1217500
+65,"d","Illinois",4022,4681400,-,-,-,-,1630,445000
+65,"d","Indiana",2558,612500,-,-,-,-,1220,338486
+65,"d","Iowa","(D)","(D)",-,-,-,-,"(D)","(D)"
+65,"d","",,,,,,,,
+65,"d","Kansas",1560,900000,224,98700,-,-,47038,21391049
+65,"d","Kentucky","(D)","(D)",-,-,-,-,"(D)","(D)"
+65,"d","Louisiana",16587,3321260,-,-,-,-,6058,1569550
+65,"d","Maine",-,-,-,-,-,-,-,-
+65,"d","Maryland",112,82000,-,-,-,-,870,297500
+65,"d","",,,,,,,,
+65,"d","Massachusetts",69,879000,-,-,18,90000,-,-
+65,"d","Michigan",7523,4208310,-,-,-,-,2060,1115600
+65,"d","Minnesota","(D)","(D)",1852,477000,"(D)","(D)",2008,818000
+65,"d","Mississippi",2356,997000,1861,870100,-,-,20368,1798386
+65,"d","Missouri",5936,1121000,-,-,-,-,4408,574420
+65,"d","",,,,,,,,
+65,"d","Montana",1960,125000,6672,2438013,-,-,1105,171400
+65,"d","Nebraska",6399,1485000,6909,2442808,-,-,15230,7038560
+65,"d","Nevada",-,-,-,-,-,-,30870,8747216
+65,"d","New Hampshire",4,100000,33,3000,-,-,-,-
+65,"d","New Jersey",640,240000,"(D)","(D)","(D)","(D)","(D)","(D)"
+65,"d","",,,,,,,,
+65,"d","New Mexico",-,-,-,-,-,-,7181,1844000
+65,"d","New York","(D)","(D)",-,-,-,-,"(D)","(D)"
+65,"d","North Carolina",2179,2637250,-,-,-,-,141,150000
+65,"d","North Dakota","(D)","(D)",-,-,-,-,"(D)","(D)"
+65,"d","Ohio","(D)",655500,"(D)","(D)",-,-,1296,"(D)"
+65,"d","",,,,,,,,
+65,"d","Oklahoma","(D)","(D)",10252,1845000,"(D)","(D)","(D)",2132695
+65,"d","Oregon",2054,1624000,2160,1330000,-,-,2669,2188412
+65,"d","Pennsylvania",98,104361,-,-,33,75000,61,360076
+65,"d","Rhode Island","(D)","(D)","(D)","(D)",-,-,-,-
+65,"d","South Carolina",854,"(D)",-,-,-,-,2060,"(D)"
+65,"d","",,,,,,,,
+65,"d","South Dakota",12052,5356000,-,-,-,-,53,210000
+65,"d","Tennessee",-,-,5341,500000,-,-,-,-
+65,"d","Texas",50979,12004558,"(D)","(D)","(D)","(D)",173661,27137700
+65,"d","Utah","(D)","(D)",6721,2892600,-,-,"(D)","(D)"
+65,"d","Vermont",20,172000,-,-,-,-,-,-
+65,"d","",,,,,,,,
+65,"d","Virginia","(D)","(D)",-,-,-,-,"(D)","(D)"
+65,"d","Washington",147,302400,1335,374000,-,-,5816,8230000
+65,"d","West Virginia",-,-,-,-,-,-,-,-
+65,"d","Wisconsin",1488,2030500,-,-,1218,630000,5255,1236025
+65,"d","Wyoming",-,-,-,-,-,-,-,-
+65,"d","",,,,,,,,
+65,"d","Water Resource Regions",,,,,,,,
+65,"d","",,,,,,,,
+65,"d","Region 01 New England",181,1240200,80,163000,18,90000,3,28500
+65,"d","Region 02 Mid-Atlantic","(D)","(D)","(D)","(D)","(D)","(D)","(D)","(D)"
+65,"d","Region 03 South Atlantic-Gulf",9210,7164037,56,175600,-,-,73443,9125929
+65,"d","Region 04 Great Lakes",8821,5937410,"(D)","(D)",-,-,"(D)","(D)"
+65,"d","Region 05 Ohio",5290,5135900,-,-,-,-,1996,256728
+65,"d","",,,,,,,,
+65,"d","Region 06 Tennessee",-,-,-,-,-,-,-,-
+65,"d","Region 07 Upper Mississippi",2917,1513900,1852,477000,2258,705000,4477,1543257
+65,"d","Region 08 Lower Mississippi",38852,7505245,11222,1527800,4543,426000,86927,10338856
+65,"d","Region 09 Souris-Red-Rainy","(D)","(D)",-,-,-,-,"(D)","(D)"
+65,"d","Region 10 Missouri",26553,8223668,12621,4856821,-,-,19366,8960460
+65,"d","",,,,,,,,
+65,"d","Region 11 Arkansas-White-Red",35247,5683000,"(D)","(D)","(D)","(D)",168632,38235128
+65,"d","Region 12 Texas-Gulf",19519,6844558,2646,754600,-,-,65581,13682316
+65,"d","Region 13 Rio Grande",1200,1600000,3300,550000,-,-,15576,6274000
+65,"d","Region 14 Upper Colorado",-,-,-,-,-,-,-,-
+65,"d","Region 15 Lower Colorado","(D)",1414033,"(D)",60000,-,-,50793,12307217
+65,"d","",,,,,,,,
+65,"d","Region 16 Great Basin","(D)","(D)","(D)","(D)",-,-,30876,8755256
+65,"d","Region 17 Pacific Northwest",3859,5835830,4705,688000,12516,1000000,14940,11915312
+65,"d","Region 18 California",140069,68259832,23227,21139850,4320,4500000,226294,131741149
+65,"d","Region 19 Alaska",-,-,-,-,-,-,-,-
+65,"d","Region 20 Hawaii",102,540960,-,-,-,-,-,-
+65,"c",""
+65,"c","See footnote(s) at end of table.","--continued"

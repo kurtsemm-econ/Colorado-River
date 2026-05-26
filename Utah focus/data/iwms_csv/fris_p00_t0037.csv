@@ -1,0 +1,101 @@
+37,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+37,"t","Table 15.  Irrigation Pumps Used on Farms Other Than for Wells:  2023"
+37,"t","[Excludes institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+37,"h","","","","","","","","",""
+37,"h","","Pumps for discharging water from tailwater pits","Pumps for discharging water from tailwater pits","Pumps for discharging water from tailwater pits","Pumps for discharging water from tailwater pits","Pumps for discharging water from tailwater pits","Pumps for discharging water from tailwater pits","Pumps for discharging water from tailwater pits","Pumps for discharging water from tailwater pits"
+37,"h","","","","","","","","",""
+37,"h","","","","","","Pumps by average discharge operating pressure","Pumps by average discharge operating pressure","Pumps by average discharge operating pressure","Pumps by average discharge operating pressure"
+37,"h","","","","","","","","",""
+37,"h","","","","Average","Average","Less","","",""
+37,"h","","","","pumping lift","operating pressure","than 15","15 to 29","30 to 59","60 PSI"
+37,"h","Geographic area","Farms","Pumps","(feet)","(PSI)","PSI","PSI","PSI","or more"
+37,"h","","","","","","","","",""
+37,"d","United States",2934,6942,13,32,849,2567,2833,693
+37,"d","",,,,,,,,
+37,"d","Alabama",-,-,-,-,-,-,-,-
+37,"d","Alaska",7,7,25,30,-,-,7,-
+37,"d","Arizona",46,129,18,23,18,57,54,-
+37,"d","Arkansas",433,1675,15,23,245,1048,382,-
+37,"d","California",732,1712,13,24,358,843,437,74
+37,"d","",,,,,,,,
+37,"d","Colorado",221,282,9,33,-,103,179,-
+37,"d","Connecticut",6,"(D)",9,35,-,-,"(D)",-
+37,"d","Delaware",-,-,-,-,-,-,-,-
+37,"d","Florida",42,68,17,24,"(D)","(D)","(D)",-
+37,"d","Georgia",63,63,14,66,9,-,27,27
+37,"d","",,,,,,,,
+37,"d","Hawaii",2,"(D)","(D)","(D)",-,-,"(D)",-
+37,"d","Idaho",173,369,7,59,-,-,145,224
+37,"d","Illinois",-,-,-,-,-,-,-,-
+37,"d","Indiana",1,"(D)","(D)","(D)",-,-,"(D)",-
+37,"d","Iowa",-,-,-,-,-,-,-,-
+37,"d","",,,,,,,,
+37,"d","Kansas",104,150,13,30,20,30,100,-
+37,"d","Kentucky",7,7,13,31,-,-,7,-
+37,"d","Louisiana",39,155,15,28,"(D)","(D)",98,-
+37,"d","Maine",5,5,15,"(D)",-,-,5,-
+37,"d","Maryland",7,67,16,31,-,-,"(D)","(D)"
+37,"d","",,,,,,,,
+37,"d","Massachusetts",107,266,9,42,18,12,220,16
+37,"d","Michigan",-,-,-,-,-,-,-,-
+37,"d","Minnesota",28,51,14,35,"(D)","(D)","(D)",18
+37,"d","Mississippi",49,106,15,29,-,49,57,-
+37,"d","Missouri",12,12,11,64,-,-,-,12
+37,"d","",,,,,,,,
+37,"d","Montana",48,147,28,24,-,84,63,-
+37,"d","Nebraska",240,290,17,17,114,136,40,-
+37,"d","Nevada",5,24,18,34,-,"(D)","(D)",-
+37,"d","New Hampshire",-,-,-,-,-,-,-,-
+37,"d","New Jersey",-,-,-,-,-,-,-,-
+37,"d","",,,,,,,,
+37,"d","New Mexico",-,-,-,-,-,-,-,-
+37,"d","New York",21,21,16,34,-,-,21,-
+37,"d","North Carolina",-,-,-,-,-,-,-,-
+37,"d","North Dakota",-,-,-,-,-,-,-,-
+37,"d","Ohio",27,88,27,35,-,-,"(D)","(D)"
+37,"d","",,,,,,,,
+37,"d","Oklahoma",29,29,4,70,-,-,-,29
+37,"d","Oregon",173,383,13,54,-,15,248,120
+37,"d","Pennsylvania",3,3,60,15,-,3,-,-
+37,"d","Rhode Island",1,"(D)","(D)","(D)",-,-,"(D)",-
+37,"d","South Carolina",2,"(D)","(D)","(D)",-,-,"(D)","(D)"
+37,"d","",,,,,,,,
+37,"d","South Dakota",-,-,-,-,-,-,-,-
+37,"d","Tennessee",-,-,-,-,-,-,-,-
+37,"d","Texas",72,146,13,54,-,-,91,55
+37,"d","Utah",66,111,14,61,-,-,-,111
+37,"d","Vermont",1,"(D)","(D)","(D)",-,-,"(D)",-
+37,"d","",,,,,,,,
+37,"d","Virginia",25,271,9,40,-,-,271,-
+37,"d","Washington",92,201,11,32,-,86,115,-
+37,"d","West Virginia",-,-,-,-,-,-,-,-
+37,"d","Wisconsin",21,42,4,10,42,-,-,-
+37,"d","Wyoming",24,41,12,36,-,7,34,-
+37,"d","",,,,,,,,
+37,"d","Water Resource Regions",,,,,,,,
+37,"d","",,,,,,,,
+37,"d","Region 01 New England",119,282,9,42,18,12,236,16
+37,"d","Region 02 Mid-Atlantic",10,70,18,30,-,"(D)",66,"(D)"
+37,"d","Region 03 South Atlantic-Gulf",134,408,11,42,13,34,332,29
+37,"d","Region 04 Great Lakes",25,"(D)",15,41,-,-,"(D)","(D)"
+37,"d","Region 05 Ohio",32,80,28,32,-,-,80,-
+37,"d","",,,,,,,,
+37,"d","Region 06 Tennessee",-,-,-,-,-,-,-,-
+37,"d","Region 07 Upper Mississippi",49,93,10,23,59,"(D)","(D)","(D)"
+37,"d","Region 08 Lower Mississippi",479,1838,14,24,240,1116,482,-
+37,"d","Region 09 Souris-Red-Rainy",-,-,-,-,-,-,-,-
+37,"d","Region 10 Missouri",395,573,18,24,114,262,185,12
+37,"d","",,,,,,,,
+37,"d","Region 11 Arkansas-White-Red",207,375,12,34,29,110,207,29
+37,"d","Region 12 Texas-Gulf",39,69,13,67,-,-,14,55
+37,"d","Region 13 Rio Grande",5,10,"(D)","(D)",-,-,10,-
+37,"d","Region 14 Upper Colorado",132,154,10,34,-,22,132,-
+37,"d","Region 15 Lower Colorado",46,129,18,23,18,57,54,-
+37,"d","",,,,,,,,
+37,"d","Region 16 Great Basin",71,135,15,56,-,"(D)","(D)",111
+37,"d","Region 17 Pacific Northwest",430,945,10,51,-,101,520,324
+37,"d","Region 18 California",752,1732,13,25,358,843,437,94
+37,"d","Region 19 Alaska",7,7,25,30,-,-,7,-
+37,"d","Region 20 Hawaii",2,"(D)","(D)","(D)",-,-,"(D)",-
+37,"c",""
+37,"c","--continued"

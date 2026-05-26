@@ -1,0 +1,105 @@
+174,"t","2022 Census of Agriculture Irrigation and Water Management Survey 2024: Released October 31, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+174,"t","Table 40.  Chemigation and Water Sources for Irrigated Items in the Open:  2023 and 2018 (continued)"
+174,"t","[Excludes area under protection and institutional, research, and experimental farms.  For meaning of abbreviations and symbols see introductory text.]"
+174,"h","","","","","","","","","","","","","",""
+174,"h","","","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)","Other small grains (barley, oats, rye, etc.)"
+174,"h","","","","","","","","","","","","","",""
+174,"h","","","","","Chemigation","Chemigation","Chemigation","Chemigation","Water source","Water source","Water source","Water source","Water source","Water source"
+174,"h","","","","","","","","","","","","","",""
+174,"h","","","","","","","","","Ground water","Ground water","On-farm","On-farm","Water from","Water from"
+174,"h","","","","Irrigated","Commercial fertilizer","Commercial fertilizer","Pesticide application","Pesticide application","from wells","from wells","surface water","surface water","off-farm suppliers","off-farm suppliers"
+174,"h","","","","acres","","","","","","","","","",""
+174,"h","Geographic area","","Farms1/","harvested1/","Farms","Acres","Farms","Acres","Farms","Acres","Farms","Acres","Farms","Acres"
+174,"h","","","","","","","","","","","","","",""
+174,"d","United States","2023",4689,1141657,652,189469,243,48308,1973,558272,730,214275,2321,468278
+174,"d","","2018",5767,1026289,677,147936,289,68478,1621,370265,948,157088,3606,566757
+174,"d","","",,,,,,,,,,,,
+174,"d","2023 DATA","",,,,,,,,,,,,
+174,"d","","",,,,,,,,,,,,
+174,"d","Alabama","",23,1150,-,-,-,-,23,1150,-,-,-,-
+174,"d","Alaska","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Arizona","",112,29852,36,9704,10,2440,38,16957,2,"(D)",79,15454
+174,"d","Arkansas","",6,204,-,-,-,-,-,-,6,204,-,-
+174,"d","California","",422,133859,32,13306,10,6000,135,65587,94,27232,287,70401
+174,"d","","",,,,,,,,,,,,
+174,"d","Colorado","",286,54580,71,22535,43,16790,169,44605,29,3535,148,12315
+174,"d","Connecticut","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Delaware","",6,389,-,-,-,-,6,389,-,-,-,-
+174,"d","Florida","",103,18458,30,10200,30,10200,71,"(D)",30,10200,2,"(D)"
+174,"d","Georgia","",41,2725,-,-,-,-,41,"(D)",41,1607,-,-
+174,"d","","",,,,,,,,,,,,
+174,"d","Hawaii","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Idaho","",1047,422348,120,35282,27,1639,375,159458,212,97698,527,172637
+174,"d","Illinois","",12,777,-,-,-,-,12,777,-,-,-,-
+174,"d","Indiana","",19,130,-,-,-,-,19,130,-,-,-,-
+174,"d","Iowa","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","","",,,,,,,,,,,,
+174,"d","Kansas","",124,24239,16,2019,-,-,124,24239,-,-,-,-
+174,"d","Kentucky","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Louisiana","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Maine","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Maryland","",8,908,-,-,-,-,8,"(D)",1,"(D)",-,-
+174,"d","","",,,,,,,,,,,,
+174,"d","Massachusetts","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Michigan","",22,1033,-,-,-,-,22,1033,-,-,-,-
+174,"d","Minnesota","",68,3108,-,-,-,-,68,3108,-,-,-,-
+174,"d","Mississippi","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Missouri","",11,11,-,-,-,-,-,-,11,11,-,-
+174,"d","","",,,,,,,,,,,,
+174,"d","Montana","",554,117556,41,4633,6,1860,27,1674,86,12623,448,103541
+174,"d","Nebraska","",198,15738,28,3360,-,-,198,"(D)",-,-,1,"(D)"
+174,"d","Nevada","",109,13262,76,5421,3,"(D)",2,"(D)",5,"(D)",102,12009
+174,"d","New Hampshire","",8,53,-,-,-,-,-,-,8,53,-,-
+174,"d","New Jersey","",16,208,-,-,-,-,16,208,-,-,-,-
+174,"d","","",,,,,,,,,,,,
+174,"d","New Mexico","",54,24923,5,1320,-,-,49,23603,-,-,9,4520
+174,"d","New York","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","North Carolina","",23,690,-,-,-,-,23,690,-,-,-,-
+174,"d","North Dakota","",15,2725,-,-,-,-,5,2200,-,-,10,525
+174,"d","Ohio","",1,"(D)",-,-,-,-,1,"(D)",-,-,1,"(D)"
+174,"d","","",,,,,,,,,,,,
+174,"d","Oklahoma","",117,65054,30,54000,-,-,117,65054,-,-,-,-
+174,"d","Oregon","",224,22709,23,1890,-,-,74,10667,71,4172,99,7870
+174,"d","Pennsylvania","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Rhode Island","",3,3,-,-,-,-,3,3,-,-,-,-
+174,"d","South Carolina","",28,1799,-,-,-,-,28,1799,-,-,-,-
+174,"d","","",,,,,,,,,,,,
+174,"d","South Dakota","",17,544,-,-,-,-,-,-,-,-,17,544
+174,"d","Tennessee","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Texas","",178,84248,19,8510,24,3768,178,84248,15,40125,15,7770
+174,"d","Utah","",391,21963,108,13243,66,1464,64,11313,44,1874,284,8776
+174,"d","Vermont","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","","",,,,,,,,,,,,
+174,"d","Virginia","",17,17,-,-,-,-,8,8,9,9,-,-
+174,"d","Washington","",118,13621,9,3046,8,2916,57,8118,23,1024,39,4479
+174,"d","West Virginia","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Wisconsin","",4,3218,-,-,-,-,4,3218,-,-,-,-
+174,"d","Wyoming","",304,59546,8,1000,16,"(D)",8,1120,43,11435,253,46991
+174,"d","","",,,,,,,,,,,,
+174,"d","Water Resource Regions","",,,,,,,,,,,,
+174,"d","","",,,,,,,,,,,,
+174,"d","Region 01 New England","",11,56,-,-,-,-,3,3,8,53,-,-
+174,"d","Region 02 Mid-Atlantic","",47,1522,-,-,-,-,38,1481,10,41,-,-
+174,"d","Region 03 South Atlantic-Gulf","",218,24822,30,10200,30,10200,186,"(D)",71,11807,2,"(D)"
+174,"d","Region 04 Great Lakes","",22,1033,-,-,-,-,22,1033,-,-,-,-
+174,"d","Region 05 Ohio","",2,"(D)",-,-,-,-,2,"(D)",-,-,1,"(D)"
+174,"d","","",,,,,,,,,,,,
+174,"d","Region 06 Tennessee","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Region 07 Upper Mississippi","",102,7186,-,-,-,-,102,7186,-,-,-,-
+174,"d","Region 08 Lower Mississippi","",6,"(D)",-,-,-,-,-,-,6,"(D)",-,-
+174,"d","Region 09 Souris-Red-Rainy","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Region 10 Missouri","",1159,218722,82,9218,6,1860,331,42124,140,24069,701,155311
+174,"d","","",,,,,,,,,,,,
+174,"d","Region 11 Arkansas-White-Red","",233,130492,61,63789,-,-,233,130492,15,40125,15,7770
+174,"d","Region 12 Texas-Gulf","",155,45197,4,740,24,3768,155,45197,-,-,4,3200
+174,"d","Region 13 Rio Grande","",195,50067,71,23630,43,16790,154,44300,28,3475,68,5667
+174,"d","Region 14 Upper Colorado","",135,4754,21,168,23,460,-,-,1,"(D)",134,"(D)"
+174,"d","Region 15 Lower Colorado","",118,36100,38,15260,10,2440,38,16957,6,"(D)",81,21010
+174,"d","","",,,,,,,,,,,,
+174,"d","Region 16 Great Basin","",490,59726,189,26940,46,1915,72,12910,69,4174,350,42642
+174,"d","Region 17 Pacific Northwest","",1357,432834,126,31774,51,4875,482,177527,286,100694,677,162058
+174,"d","Region 18 California","",439,128886,30,7750,10,6000,155,66187,90,26540,288,65520
+174,"d","Region 19 Alaska","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"d","Region 20 Hawaii","",-,-,-,-,-,-,-,-,-,-,-,-
+174,"c",""
+174,"c","See footnote(s) at end of table.","--continued"
